@@ -17,7 +17,15 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
-body { background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.6; }
+body {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(196, 181, 253, 0.28) 0%, transparent 45%),
+    radial-gradient(circle at 88% 22%, rgba(186, 230, 253, 0.35) 0%, transparent 45%),
+    #f8fafc;
+  color: var(--ink);
+  font-family: var(--sans);
+  line-height: 1.6;
+}
 a { color: var(--primary); text-decoration: none; }
 
 .ticker {
