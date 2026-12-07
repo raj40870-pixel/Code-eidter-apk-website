@@ -185,7 +185,17 @@ footer { background: var(--dark-card); color: #cbd5e1; padding: 48px 0 28px; fon
 .modal img { max-height: 90vh; max-width: 92vw; border-radius: 10px; }
 
 @media (max-width: 780px) {
-  .hero-grid { grid-template-columns: 1fr; }
+  html, body { overflow-x: hidden; }
+  .wrap { padding: 0 14px; }
+  .nav { height: auto; padding: 10px 14px; flex-wrap: wrap; }
   .nav-links { display: none; }
-  h1 { font-size: 1.85rem; }
+  .hero { padding: 32px 0 28px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 22px; }
+  h1 { font-size: 1.65rem; }
+  .cta-row .btn { width: 100%; justify-content: center; }
+  .notice-grid { grid-template-columns: 1fr; }
+  .shots { padding: 16px 12px; gap: 14px; }
+  .shot { flex: 0 0 155px; animation: none; }
+  .lang-table { display: block; overflow-x: auto; white-space: nowrap; }
+  .foot-grid { grid-template-columns: 1fr; text-align: center; }
 }
