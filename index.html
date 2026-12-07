@@ -136,18 +136,28 @@
       </div>
     </section>
 
-    <section id="setup-guide">
+    <section id="how-to-use">
       <div class="wrap">
         <div class="sec-head">
-          <h2>v1.40 Visual Setup Guide (Live Now)</h2>
-          <p>Step-by-step walkthrough of the current live v1.40 release. Click any screenshot to zoom.</p>
+          <h2>How to Use &amp; Setup Guide (v1.41)</h2>
+          <p>Quick step-by-step instructions for GitHub, Built-in Browser, and Offline Compilers.</p>
         </div>
-        <div class="shots">
-          <div class="shot"><img src="assets/images/real-step1-main-screen.jpg" alt="Main Screen" /><span>1. Main Screen &amp; Terminal</span></div>
-          <div class="shot"><img src="assets/images/real-step2-explorer-drawer.jpg" alt="Explorer Drawer" /><span>2. Explorer Drawer</span></div>
-          <div class="shot"><img src="assets/images/real-step3-menu-options.jpg" alt="Menu Options" /><span>3. Menu &amp; Linux Setup</span></div>
-          <div class="shot"><img src="assets/images/real-step4-install-dialog.jpg" alt="Install Dialog" /><span>4. Install Confirmation</span></div>
-          <div class="shot"><img src="assets/images/real-step5-downloading-linux.jpg" alt="Downloading" /><span>5. Downloading Toolchain</span></div>
+        <div class="feat-grid">
+          <div class="feat-card">
+            <div class="feat-icon">🔑</div>
+            <h3>1. Connect GitHub (PAT Token)</h3>
+            <p>Go to GitHub → <strong>Settings → Developer settings → Personal access tokens (classic)</strong> → select <code>repo</code> → generate token. Open the app's <strong>Git</strong> tab, tap <strong>PAT Token</strong>, paste your <code>ghp_...</code> token, and Clone/Commit/Push.</p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon">🌐</div>
+            <h3>2. Built-in Browser &amp; DevTools</h3>
+            <p>Create <code>index.html</code> in Explorer, tap <strong>Run</strong> (or open the <strong>Browser</strong> tab) to launch the local web server on <code>localhost:8080</code> with live DevTools Console inspection.</p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon">⚙️</div>
+            <h3>3. One-Tap Offline Compilers</h3>
+            <p>Create any supported file (e.g. <code>main.cpp</code>, <code>main.py</code>, <code>main.nim</code>) and tap <strong>Run</strong>. The app downloads that toolchain once and runs offline afterward.</p>
+          </div>
         </div>
       </div>
     </section>
