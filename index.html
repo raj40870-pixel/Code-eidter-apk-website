@@ -4,1210 +4,178 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CodeEditor IDE - Mobile Coding</title>
-
-  <!-- Primary SEO Meta Tags -->
-  <meta name="title" content="TermCode IDE (Code Editor) - Offline C++ Python Java Compiler for Android" />
-  <meta name="description" content="Download TermCode IDE (Code Editor) v1.40 APK for Android. High-performance offline C, C++, Python, Java, Rust &amp; Go compiler with embedded Linux terminal, apt package manager, and live web preview." />
-  <meta name="keywords" content="Offline C++ Python Java Compiler for Android, TermCode IDE, Mobile Linux Code Editor, Code Editor Android, Termux IDE, offline coding app, C++ compiler android, Python mobile IDE, Java OpenJDK android, mobile programming" />
-  <meta name="author" content="Kamaljit Singh (TermCode IDE)" />
-  <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#030712" />
-  <meta name="google-site-verification" content="google61d8850f40d616b0" />
-  <link rel="canonical" href="https://termcode-ide-website.pages.dev/" />
-  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://termcode-ide-website.pages.dev/sitemap.xml" />
-
-  <!-- Open Graph / Facebook / WhatsApp -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://termcode-ide-website.pages.dev/" />
-  <meta property="og:title" content="TermCode IDE - Offline C++ Python Java Compiler for Android" />
-  <meta property="og:description" content="Write, compile, and run C, C++, Java, Rust, Python, Go, and 15+ languages offline on your Android device. Complete embedded Linux terminal and modern tabbed editor." />
-  <meta property="og:image" content="https://termcode-ide-website.pages.dev/assets/images/logo-banner.jpg" />
-  <meta property="og:image:alt" content="TermCode IDE - Mobile Linux Code Editor &amp; Compiler Suite" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:site_name" content="TermCode IDE" />
-  <meta property="og:locale" content="en_US" />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:url" content="https://termcode-ide-website.pages.dev/" />
-  <meta name="twitter:title" content="TermCode IDE - Offline C++ Python Java Compiler for Android" />
-  <meta name="twitter:description" content="Write, compile, and run C, C++, Java, Rust, Python, and 15+ languages offline on Android with TermCode IDE. Built-in Linux terminal and zero telemetry." />
-  <meta name="twitter:image" content="https://termcode-ide-website.pages.dev/assets/images/logo-banner.jpg" />
-  <meta name="twitter:image:alt" content="TermCode IDE - Mobile Linux Code Editor" />
-
   <link rel="icon" type="image/png" href="assets/images/logo.png" />
-  
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-  <!-- External Stylesheet -->
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/style.css?v=4" />
 </head>
 <body>
 
-  <!-- Ambient Light Effects -->
-  <div class="ambient-bg">
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
+  <div class="ticker">
+    <marquee behavior="scroll" direction="left" scrollamount="5">
+      CodeEditor IDE - Mobile Coding • Live: v1.40 (Indus Appstore) • Upcoming: v1.41 (30+ Offline Languages, 5-Tab Pro UI, Git &amp; GitHub PAT, Built-in DevTools) • 100% Open Source (GNU GPLv3) Powered by Termux
+    </marquee>
   </div>
 
-  <!-- Header -->
   <header>
-    <div class="container">
-      <div class="nav-inner">
-        <a href="#" class="brand">
-          <img src="assets/images/logo.png" alt="Code Editor Logo" class="brand-logo-img" onerror="this.src='assets/images/logo-banner.jpg'" />
-          <div class="brand-text">
-            <span class="brand-title">CodeEditor IDE</span>
-            <span class="brand-tag">Mobile Coding</span>
-          </div>
-        </a>
-
-        <ul class="nav-links">
-          <li><a href="#download">Download APK</a></li>
-          <li><a href="#visual-guide">Setup Guide</a></li>
-          <li><a href="#in-app-guide">Compilers</a></li>
-          <li><a href="#languages">Languages</a></li>
-          <li><a href="https://github.com/raj40870-pixel/TermCode-IDE-" target="_blank" rel="noopener noreferrer">Open Source</a></li>
-          <li><a href="#about-compliance">Specs &amp; Licenses</a></li>
-        </ul>
-
-        <div class="nav-actions">
-          <a href="apk/CodeEditor-v1.40.apk" download="CodeEditor-v1.40.apk" class="btn-nav-primary" aria-label="Direct Download Code Editor v1.40 APK (3.43 MB)" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%);">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-            Download APK
-          </a>
+    <div class="wrap nav">
+      <a href="#" class="brand">
+        <img src="assets/images/logo.png" alt="CodeEditor IDE" />
+        <div>
+          CodeEditor IDE
+          <small>MOBILE CODING</small>
         </div>
-      </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#preview">v1.41 Preview</a></li>
+        <li><a href="#languages">30+ Languages</a></li>
+        <li><a href="https://github.com/raj40870-pixel/TermCode-IDE-" target="_blank">Open Source</a></li>
+      </ul>
+      <a href="apk/CodeEditor-v1.40.apk" download="CodeEditor-v1.40.apk" class="btn btn-green">⬇ Download v1.40</a>
     </div>
   </header>
 
-  <!-- Mobile Horizontal Quick Scroll Bar -->
-  <div class="mobile-subnav-wrapper" role="navigation" aria-label="Quick mobile section navigation">
-    <div class="mobile-subnav">
-      <a href="apk/CodeEditor-v1.40.apk" download="CodeEditor-v1.40.apk" class="subnav-pill" aria-label="Direct APK Download v1.40 (3.4 MB)" style="border-color: #10b981; color: #34d399; font-weight: 700;">⚡ Direct APK (3.4 MB)</a>
-      <a href="https://www.phonepeappstore.com/apps/education/code-editor/app.code.editor/?page=details&id=app.code.editor" target="_blank" rel="noopener noreferrer" class="subnav-pill" aria-label="Open Code Editor on Indus Appstore">🇮🇳 Indus Appstore</a>
-      <a href="#visual-guide" class="subnav-pill" aria-label="Jump to Visual Setup Guide">📱 Visual Guide</a>
-      <a href="#in-app-guide" class="subnav-pill" aria-label="Jump to 15+ Compilers Guide">🛠️ 15+ Compilers</a>
-      <a href="#languages" class="subnav-pill" aria-label="Jump to Supported Language Stacks">💻 Supported Stacks</a>
-      <a href="https://github.com/raj40870-pixel/TermCode-IDE-" target="_blank" rel="noopener noreferrer" class="subnav-pill" aria-label="Open Source GitHub Repository">💻 Open Source</a>
-      <a href="#about-compliance" class="subnav-pill" aria-label="Jump to Specs and Licenses">🛡️ Licenses</a>
-    </div>
-  </div>
-
-  <main class="container">
-    <!-- Hero Section -->
+  <main>
     <section class="hero">
-      <div class="hero-icon-wrapper">
-        <img src="assets/images/logo-banner.jpg" alt="Code Editor App Icon Banner" class="hero-app-icon" />
-      </div>
-
-      <div class="badge-pill">
-        <span class="badge-dot" aria-hidden="true"></span>
-        Live: v1.40 • v1.41 (30+ Languages &amp; Pro UI) Coming Soon
-      </div>
-
-      <h1 class="hero-title">
-        Your Complete Mobile IDE &amp; <span class="gradient-text">Compiler for Android</span>
-      </h1>
-
-      <p class="hero-desc">
-        Write, compile, and run C, C++, Java, Rust, Python, Go, Node.js, and 15+ programming languages offline on your phone with zero root required. Currently live on Indus Appstore with Latest Release v1.40 (versionCode 37, Target SDK 36), featuring official store compliance, built-in Linux Environment CDN integration, multi-hop CDN redirect handling, isolated Java build cache ($HOME/.bin_cache), physical shared library materialization, and multi-language compilation with zero root.
-      </p>
-
-      <div class="hero-cta">
-        <a href="apk/CodeEditor-v1.40.apk" download="CodeEditor-v1.40.apk" class="btn-main btn-direct-hero" id="hero-direct-apk" aria-label="Direct Download CodeEditor v1.40 APK (3.4 MB)">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-          Direct Download APK (3.4 MB)
-        </a>
-        <a href="https://www.phonepeappstore.com/apps/education/code-editor/app.code.editor/?page=details&id=app.code.editor" target="_blank" rel="noopener noreferrer" class="btn-main btn-download-hero" aria-label="Install Code Editor from Indus Appstore (Official)">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-          Get on Indus Appstore 🇮🇳
-        </a>
-        <a href="#visual-guide" class="btn-main btn-secondary-hero" aria-label="Scroll down to Setup Guidelines">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
-          Setup Guidelines
-        </a>
-      </div>
-
-      <!-- Highlights Specs Row -->
-      <div class="specs-row">
-        <div class="spec-item">
-          <div class="spec-icon">⚡</div>
-          <div>
-            <div class="spec-title">15+ Compilers</div>
-            <div class="spec-sub">Native LLVM &amp; interpreters</div>
-          </div>
-        </div>
-        <div class="spec-item">
-          <div class="spec-icon">🔒</div>
-          <div>
-            <div class="spec-title">100% Offline</div>
-            <div class="spec-sub">Zero root required</div>
-          </div>
-        </div>
-        <div class="spec-item">
-          <div class="spec-icon">🌐</div>
-          <div>
-            <div class="spec-title">Full-Stack &amp; Web</div>
-            <div class="spec-sub">Node.js + Live HTML preview</div>
-          </div>
-        </div>
-        <div class="spec-item">
-          <div class="spec-icon">📦</div>
-          <div>
-            <div class="spec-title">Target SDK 36 Build</div>
-            <div class="spec-sub">Ultra-fast R8 optimized</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- JVM & Java Runtime Prerequisite Notice -->
-      <div style="margin-top: 32px; background: linear-gradient(135deg, rgba(99, 102, 241, 0.12), rgba(168, 85, 247, 0.08)); border: 1px solid rgba(168, 85, 247, 0.35); border-radius: 16px; padding: 22px 26px; box-shadow: 0 10px 30px -10px rgba(99, 102, 241, 0.2);">
-        <div style="display: flex; gap: 16px; align-items: flex-start;">
-          <div style="font-size: 2rem; line-height: 1; padding: 4px;">☕</div>
-          <div>
-            <h4 style="font-size: 1.1rem; font-weight: 700; color: #ffffff; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-              Important Notice: Java (OpenJDK 21) Prerequisite
-              <span style="font-size: 0.72rem; padding: 3px 8px; border-radius: 999px; background: rgba(234, 179, 8, 0.2); color: #facc15; font-weight: 700; border: 1px solid rgba(234, 179, 8, 0.4);">REQUIRED FOR JVM LANGUAGES</span>
-            </h4>
-            <p style="font-size: 0.93rem; color: var(--text-dim); line-height: 1.65; margin: 0 0 10px 0;">
-              Some modern languages run on top of the Java Virtual Machine (JVM). Specifically, <strong>Kotlin (<code>Main.kt</code>)</strong> and <strong>Groovy (<code>Main.groovy</code>)</strong> require <strong>Java (OpenJDK 21)</strong> to compile and execute code on Android.
-            </p>
-            <div style="background: rgba(15, 23, 42, 0.6); border-radius: 10px; padding: 12px 16px; border: 1px solid rgba(255, 255, 255, 0.08); font-size: 0.88rem; color: #cbd5e1;">
-              💡 <strong>How to Avoid Errors:</strong> Before running a Kotlin or Groovy project, ensure Java is installed. You can simply create and run a quick <code>Main.java</code> file, or tap to install OpenJDK 21 from the app prompt. Once Java is installed, all JVM, Kotlin, and Groovy scripts run seamlessly!
-            </div>
-            <div style="background: rgba(239, 68, 68, 0.10); border-radius: 10px; padding: 12px 16px; border: 1px solid rgba(239, 68, 68, 0.35); font-size: 0.88rem; color: #fecaca; margin-top: 10px;">
-              ⚠️ <strong>Important Storage Notice:</strong> Never tap <strong>Clear Data / Clear Storage</strong> in Android App Settings after installing compilers. All offline Linux toolchains and libraries are stored inside the app's private storage—clearing app data will reset the environment and require re-downloading them.
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Download Portal -->
-    <section class="download-portal" id="download">
-      <div class="portal-grid">
-        <div class="portal-info">
-          <span class="portal-tag">Official Download Hub 🚀</span>
-          <h2 class="portal-title">Get CodeEditor IDE for Android</h2>
-          <p class="portal-desc">
-            Download the signed release package directly to your phone or install via <strong>Indus Appstore</strong> (Made in India by PhonePe). Works smoothly on all Samsung, Xiaomi, OnePlus, Vivo, Oppo, Realme, and Google Pixel devices without root.
-          </p>
-
-          <div class="meta-pills">
-            <div class="meta-pill"><span>🏷️ Version:</span> <strong>v1.40 (versionCode 37)</strong></div>
-            <div class="meta-pill"><span>📦 Package:</span> <strong>app.code.editor</strong></div>
-            <div class="meta-pill"><span>📱 Target:</span> <strong>Target SDK 36 (Android 7.0+)</strong></div>
-            <div class="meta-pill"><span>⚡ Size:</span> <strong>3.43 MB (Ultra Lightweight)</strong></div>
-            <div class="meta-pill"><span>🛡️ Security:</span> <strong>100% Virus-Free &amp; Verified</strong></div>
-            <div class="meta-pill"><span>⚡ Compilers:</span> <strong>15+ Offline Language Runtimes</strong></div>
-            <div class="meta-pill"><span>🔄 Updates:</span> <strong>Direct APK + Store Updates</strong></div>
-          </div>
-
-          <!-- Dual Download Buttons Group -->
-          <div class="download-buttons-group">
-            <a href="apk/CodeEditor-v1.40.apk" download="CodeEditor-v1.40.apk" class="btn-big-download" id="portal-direct-apk" aria-label="Direct Download CodeEditor v1.40 APK (3.43 MB)">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-              Direct Download APK (3.4 MB)
-            </a>
-            <a href="https://www.phonepeappstore.com/apps/education/code-editor/app.code.editor/?page=details&id=app.code.editor" target="_blank" rel="noopener noreferrer" class="btn-big-download btn-store-alt" aria-label="Open Code Editor on PhonePe Indus Appstore">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              Get on Indus Appstore 🇮🇳
-            </a>
-          </div>
-
-          <!-- Samsung & Android Quick Installation Guide Tip -->
-          <div class="samsung-tip-box" style="margin-top: 18px; padding: 14px 18px; background: rgba(30, 41, 59, 0.7); border: 1px solid rgba(59, 130, 246, 0.35); border-radius: 14px; font-size: 0.9rem; line-height: 1.5; color: #cbd5e1;">
-            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px; color: #60a5fa; font-weight: 700;">
-              <span>💡 Samsung &amp; Android Device Quick Install Guide:</span>
-            </div>
-            <div style="font-size: 0.88rem;">
-              <strong>1.</strong> Tap <strong>Direct Download APK</strong> above.<br/>
-              <strong>2.</strong> When the download finishes, tap <strong>Open</strong> from your notification bar or Downloads folder.<br/>
-              <strong>3.</strong> If Samsung / Android displays <em>"For your security, your phone is not allowed to install unknown apps"</em>, simply tap <strong>Settings &rarr; Allow from this source</strong>, then tap <strong>Install</strong>. Done!
-            </div>
-          </div>
-
-          <div class="code-cmd-box" style="margin-top: 14px;">
-            <span class="prompt">SHA-256:</span>c713779391a326d7333a08b52906417e47bee83ebfe6d2627f9637289afdd63a
-          </div>
-        </div>
-
-        <!-- Scan to Open Store QR -->
-        <div class="qr-card">
-          <a href="https://www.phonepeappstore.com/apps/education/code-editor/app.code.editor/?page=details&id=app.code.editor" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: inherit;" aria-label="Scan QR code to install Code Editor directly from Indus Appstore">
-            <div class="qr-box">
-              <svg viewBox="0 0 100 100" fill="#0f172a" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <rect x="5" y="5" width="28" height="28" rx="4" fill="#0f172a" />
-                <rect x="9" y="9" width="20" height="20" rx="2" fill="#ffffff" />
-                <rect x="13" y="13" width="12" height="12" rx="2" fill="#4f46e5" />
-                <rect x="67" y="5" width="28" height="28" rx="4" fill="#0f172a" />
-                <rect x="71" y="9" width="20" height="20" rx="2" fill="#ffffff" />
-                <rect x="75" y="13" width="12" height="12" rx="2" fill="#4f46e5" />
-                <rect x="5" y="67" width="28" height="28" rx="4" fill="#0f172a" />
-                <rect x="9" y="71" width="20" height="20" rx="2" fill="#ffffff" />
-                <rect x="13" y="75" width="12" height="12" rx="2" fill="#4f46e5" />
-                <rect x="38" y="8" width="6" height="6" fill="#0f172a" rx="1"/>
-                <rect x="48" y="12" width="6" height="6" fill="#0f172a" rx="1"/>
-                <rect x="56" y="8" width="6" height="6" fill="#0f172a" rx="1"/>
-                <rect x="38" y="22" width="6" height="6" fill="#0f172a" rx="1"/>
-                <rect x="48" y="26" width="6" height="6" fill="#0f172a" rx="1"/>
-                <rect x="38" y="38" width="8" height="8" fill="#4f46e5" rx="2"/>
-                <rect x="50" y="40" width="6" height="6" fill="#0f172a" rx="1"/>
-                <rect x="62" y="38" width="6" height="6" fill="#0f172a" rx="1"/>
-                <rect x="74" y="44" width="6" height="6" fill="#0f172a" rx="1"/>
-                <rect x="8" y="54" width="6" height="6" fill="#0f172a" rx="1"/>
-                <rect x="22" y="52" width="6" height="6" fill="#0f172a" rx="1"/>
-                <rect x="48" y="56" width="8" height="8" fill="#4f46e5" rx="2"/>
-                <rect x="64" y="50" width="6" height="6" fill="#0f172a" rx="1"/>
-                <rect x="76" y="54" width="6" height="6" fill="#0f172a" rx="1"/>
-                <rect x="38" y="70" width="6" height="6" fill="#0f172a" rx="1"/>
-                <rect x="48" y="68" width="6" height="6" fill="#0f172a" rx="1"/>
-                <rect x="72" y="70" width="6" height="6" fill="#0f172a" rx="1"/>
-                <rect x="84" y="68" width="8" height="8" fill="#4f46e5" rx="2"/>
-                <rect x="38" y="84" width="6" height="6" fill="#0f172a" rx="1"/>
-                <rect x="50" y="82" width="8" height="8" fill="#0f172a" rx="2"/>
-                <rect x="76" y="86" width="6" height="6" fill="#0f172a" rx="1"/>
-              </svg>
-            </div>
-            <div class="qr-label">Scan from Mobile</div>
-            <div class="qr-hint">Opens directly on Indus Appstore</div>
-          </a>
-          <div style="margin-top: 10px; font-size: 0.82rem; color: #94a3b8;">
-            <a href="apk/CodeEditor-v1.40.apk" download="CodeEditor-v1.40.apk" aria-label="Direct APK Download link" style="color: #34d399; font-weight: 600; text-decoration: underline;">Direct APK Download Link</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- STEP-BY-STEP VISUAL SETUP GUIDELINES (REAL SCREENSHOTS) -->
-    <section id="visual-guide">
-      <div class="section-head">
-        <div class="section-eyebrow">Real App Walkthrough</div>
-        <h2 class="section-title">Visual Step-By-Step Setup &amp; Usage</h2>
-        <p class="section-desc">
-          Follow along with genuine Android screenshots from Code Editor showing how to bootstrap Linux, auto-install compilers from CDN, create files, and run code.
-        </p>
-      </div>
-
-      <!-- PHASE 1: LINUX ENVIRONMENT SETUP -->
-      <div class="phase-divider">
-        <span class="phase-pill">Phase 1 • Linux Environment Bootstrap (~31 MB)</span>
-        <div class="phase-line"></div>
-      </div>
-
-      <div class="visual-guide-container">
-        <!-- Step 1: Launch App & Open Explorer Drawer -->
-        <div class="visual-step-card wide-media">
-          <div class="step-info-col">
-            <div class="step-badge">STEP 1 • LAUNCH &amp; OPEN EXPLORER</div>
-            <h3 class="step-title">Launch App &amp; Tap Three Lines (≡) Menu</h3>
-            <p class="step-desc">
-              When you launch <strong>Code Editor</strong>, the main IDE opens with default starter code. Notice the terminal banner at the bottom prompting you to initialize the Linux subsystem.
-            </p>
-            <ul class="action-checklist">
-              <li>
-                <div class="check-icon">✓</div>
-                <div><span class="pointer-pill">Step 1</span> Tap the <strong>Three Lines (≡)</strong> hamburger icon on the top-left toolbar.</div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>Terminal Notification:</strong> <code>⚡ Type 'pkg setup' or tap Menu &gt; 'Install Linux Environment' to enable Clang, Python, and pkg package manager.</code></div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>Explorer Drawer Slides Open:</strong> Displays your project structure (<code>CPPSTARTER</code>), default source files (<code>main.cpp</code>), and action bar.</div>
-              </li>
-            </ul>
-          </div>
-          <div class="step-img-col">
-            <div class="dual-frames">
-              <div class="dual-frame-item">
-                <div class="frame-label">A. First Launch Prompt</div>
-                <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: First Launch Main Screen with Terminal Hint" onclick="openLightbox('assets/images/real-step1-main-screen.jpg', 'First Launch Main Screen with Terminal Hint')">
-                  <img src="assets/images/real-step1-main-screen.jpg" alt="First Launch Main Screen with Terminal Hint" />
-                  <div class="zoom-hint" aria-hidden="true">🔍 Zoom</div>
-                </div>
-              </div>
-              <div class="dual-frame-item">
-                <div class="frame-label">B. Tap (≡) Explorer</div>
-                <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: Explorer Drawer Slides Open" onclick="openLightbox('assets/images/real-step2-explorer-drawer.jpg', 'Explorer Drawer Slides Open')">
-                  <img src="assets/images/real-step2-explorer-drawer.jpg" alt="Explorer Drawer Slides Open" />
-                  <div class="zoom-hint" aria-hidden="true">🔍 Zoom</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Step 2: Three-Dots Menu & Install Linux Option -->
-        <div class="visual-step-card reverse">
-          <div class="step-img-col">
-            <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: Three Dots Menu with Install Linux Environment Option" onclick="openLightbox('assets/images/real-step3-menu-options.jpg', 'Three Dots Menu with Install Linux Environment Option')">
-              <img src="assets/images/real-step3-menu-options.jpg" alt="Three Dots Menu with Install Linux Environment Option" />
-              <div class="zoom-hint" aria-hidden="true">🔍 Tap to Zoom</div>
-            </div>
-          </div>
-          <div class="step-info-col">
-            <div class="step-badge">STEP 2 • THREE-DOTS (⋮) MENU</div>
-            <h3 class="step-title">Tap Three-Dots (⋮) for Core Tools &amp; Actions</h3>
-            <p class="step-desc">
-              Inside the Explorer panel header, tap the <strong>Three-Dots (⋮)</strong> menu button to reveal core IDE tools, theme selectors, and system actions.
-            </p>
-            <ul class="action-checklist">
-              <li>
-                <div class="check-icon">✓</div>
-                <div><span class="pointer-pill">Step 2</span> Tap the <strong>Three-Dots (⋮)</strong> icon in the top right of the Explorer header.</div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div><span class="pointer-pill green">Core Actions</span> Access <strong>"⚡ Install / Reinstall Linux Environment"</strong>, <strong>"🎨 Editor Settings &amp; Themes"</strong>, and <strong>"🛠️ Compiler Setup Guide"</strong>.</div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>Ecosystem &amp; Updates:</strong> The app menu opens the <code>🌐 Official Website</code> and lets users run a manual <code>🔎 Check Latest Version</code>; it does not download or install updates automatically.</div>
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Step 3: Install Linux Confirmation & Download Progress -->
-        <div class="visual-step-card wide-media">
-          <div class="step-info-col">
-            <div class="step-badge">STEP 3 • 1-TAP LINUX INSTALLATION</div>
-            <h3 class="step-title">Tap "Install Now" &amp; Watch Progress Bar</h3>
-            <p class="step-desc">
-              A dialog modal details the embedded Linux system (~31 MB). No third-party apps, no root access, and no manual terminal commands are needed.
-            </p>
-            <ul class="action-checklist">
-              <li>
-                <div class="check-icon">✓</div>
-                <div><span class="pointer-pill green">Step 3</span> Tap <strong>"Install Now"</strong> in the confirmation dialog.</div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>Automated Bootstrap:</strong> Installs bash, apt, and the full pkg package manager directly into app storage.</div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>Live Horizontal Progress Bar:</strong> Displays <code>Downloading core Linux packages (23MB / 31MB)... 51%</code> and finishes in ~10 seconds.</div>
-              </li>
-            </ul>
-          </div>
-          <div class="step-img-col">
-            <div class="dual-frames">
-              <div class="dual-frame-item">
-                <div class="frame-label">A. Confirmation Dialog</div>
-                <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: Install Linux Confirmation Dialog" onclick="openLightbox('assets/images/real-step4-install-dialog.jpg', 'Install Linux Confirmation Dialog')">
-                  <img src="assets/images/real-step4-install-dialog.jpg" alt="Install Linux Confirmation Dialog" />
-                  <div class="zoom-hint" aria-hidden="true">🔍 Zoom</div>
-                </div>
-              </div>
-              <div class="dual-frame-item">
-                <div class="frame-label">B. Download Progress</div>
-                <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: Linux Package Download Progress Bar" onclick="openLightbox('assets/images/real-step5-downloading-linux.jpg', 'Linux Package Download Progress Bar')">
-                  <img src="assets/images/real-step5-downloading-linux.jpg" alt="Linux Package Download Progress Bar" />
-                  <div class="zoom-hint" aria-hidden="true">🔍 Zoom</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Step 4: Linux Ready & Terminal Shell Active -->
-        <div class="visual-step-card reverse">
-          <div class="step-img-col">
-            <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: Linux Ready Notification in Terminal" onclick="openLightbox('assets/images/real-step6-linux-ready.jpg', 'Linux Ready Notification in Terminal')">
-              <img src="assets/images/real-step6-linux-ready.jpg" alt="Linux Ready Notification in Terminal" />
-              <div class="zoom-hint" aria-hidden="true">🔍 Tap to Zoom</div>
-            </div>
-          </div>
-          <div class="step-info-col">
-            <div class="step-badge">STEP 4 • LINUX READY</div>
-            <h3 class="step-title">Embedded Linux Userland Initialized</h3>
-            <p class="step-desc">
-              The terminal automatically confirms successful deployment of the Linux bash environment and package manager.
-            </p>
-            <ul class="action-checklist">
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>Terminal Notification:</strong> <code>[Termux Linux Ready - /data/user/0/app.code.editor/files/usr/bin/bash]</code></div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>Shell Ready:</strong> <code>Try: 'pkg install clang' or 'pkg install python'</code></div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div>Your Android device is now a fully functional offline development workstation.</div>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <!-- PHASE 2: AUTOMATED COMPILER CDN DOWNLOAD & C++ RUN -->
-      <div class="phase-divider">
-        <span class="phase-pill">Phase 2 • 1-Click Toolchain CDN &amp; Real Execution</span>
-        <div class="phase-line"></div>
-      </div>
-
-      <div class="visual-guide-container">
-        <!-- Step 5: Automated Toolchain Download from GitHub CDN -->
-        <div class="visual-step-card wide-media">
-          <div class="step-info-col">
-            <div class="step-badge">STEP 5 • AUTO COMPILER CDN DOWNLOAD</div>
-            <h3 class="step-title">Tap RUN (▶) — Zero-Config Toolchain Download</h3>
-            <p class="step-desc">
-              You do not need to configure build paths or manually hunt for compilers. Simply hit <strong>RUN (▶)</strong>!
-            </p>
-            <ul class="action-checklist">
-              <li>
-                <div class="check-icon">✓</div>
-                <div><span class="pointer-pill green">Step 5</span> Tap <strong>RUN</strong> in the top action bar on <code>main.cpp</code>.</div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>TermCode Package Manager:</strong> Detects that Clang (C/C++) is missing and connects directly to <strong>TermCode GitHub CDN</strong>.</div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>High-Speed CDN:</strong> Downloads <code>c_cpp.zip</code> (207 MB) with real-time percentage progress bar.</div>
-              </li>
-            </ul>
-          </div>
-          <div class="step-img-col">
-            <div class="dual-frames">
-              <div class="dual-frame-item">
-                <div class="frame-label">A. Auto Compiler Trigger</div>
-                <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: Auto Compiler Installation Trigger" onclick="openLightbox('assets/images/real-step7-auto-compiler-trigger.jpg', 'Auto Compiler Installation Trigger')">
-                  <img src="assets/images/real-step7-auto-compiler-trigger.jpg" alt="Auto Compiler Installation Trigger" />
-                  <div class="zoom-hint" aria-hidden="true">🔍 Zoom</div>
-                </div>
-              </div>
-              <div class="dual-frame-item">
-                <div class="frame-label">B. CDN Download (46%)</div>
-                <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: Downloading c_cpp.zip from GitHub CDN" onclick="openLightbox('assets/images/real-step8-compiler-downloading.jpg', 'Downloading c_cpp.zip from GitHub CDN')">
-                  <img src="assets/images/real-step8-compiler-downloading.jpg" alt="Downloading c_cpp.zip from GitHub CDN" />
-                  <div class="zoom-hint" aria-hidden="true">🔍 Zoom</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Step 6: Native Extraction & First Real C++ Output -->
-        <div class="visual-step-card wide-media reverse">
-          <div class="step-img-col">
-            <div class="dual-frames">
-              <div class="dual-frame-item">
-                <div class="frame-label">A. Native Extraction</div>
-                <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: Extracting Clang and GCC into Linux" onclick="openLightbox('assets/images/real-step9-compiler-extracting.jpg', 'Extracting Clang and GCC into Linux')">
-                  <img src="assets/images/real-step9-compiler-extracting.jpg" alt="Extracting Clang and GCC into Linux" />
-                  <div class="zoom-hint" aria-hidden="true">🔍 Zoom</div>
-                </div>
-              </div>
-              <div class="dual-frame-item">
-                <div class="frame-label">B. Real Clang++ Output</div>
-                <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: C++ Compilation and Terminal Output" onclick="openLightbox('assets/images/real-step10-compile-run-output.jpg', 'C++ Compilation and Terminal Output')">
-                  <img src="assets/images/real-step10-compile-run-output.jpg" alt="C++ Compilation and Terminal Output" />
-                  <div class="zoom-hint" aria-hidden="true">🔍 Zoom</div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="step-info-col">
-            <div class="step-badge">STEP 6 • LIVE COMPILATION &amp; OUTPUT</div>
-            <h3 class="step-title">Toolchain Extracted &amp; Native Clang++ Output</h3>
-            <p class="step-desc">
-              The app unpacks the toolchain into your Linux userland and executes the compiler seamlessly without leaving the editor.
-            </p>
-            <ul class="action-checklist">
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>Automatic Unpack:</strong> <code>Extracting Clang &amp; GCC (C/C++) into Linux environment... 68%</code>.</div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>Terminal Notification:</strong> <code>✓ Library is installed successfully!</code></div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>Native Execution Command:</strong> <code>$ clang++ -std=c++17 "main.cpp" -o "$HOME/.bin_cache/main.out"</code> with isolated caching.</div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>Real Program Output:</strong> <strong style="color: #38bdf8;">Hello from C++ in Code Editor!</strong> with <code>[ ⚡ Finished in 5.89s | Exit code 0 ]</code>.</div>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <!-- PHASE 3: FILE MANAGEMENT & MULTI-LANGUAGE CODING -->
-      <div class="phase-divider">
-        <span class="phase-pill">Phase 3 • Project Files &amp; Multi-Language Coding</span>
-        <div class="phase-line"></div>
-      </div>
-
-      <div class="visual-guide-container">
-        <!-- Step 7: Create New Files & Folders -->
-        <div class="visual-step-card wide-media">
-          <div class="step-info-col">
-            <div class="step-badge">STEP 7 • CREATE NEW FILES &amp; FOLDERS</div>
-            <h3 class="step-title">Tap [📁+] to Create Files, Folders &amp; Starter Templates</h3>
-            <p class="step-desc">
-              Managing project files is fast and intuitive. Create new code files with automatic starter templates, organize nested directories, or open any project folder directly from your device storage.
-            </p>
-            <ul class="action-checklist">
-              <li>
-                <div class="check-icon">✓</div>
-                <div><span class="pointer-pill">Step 7</span> In the Explorer header, tap the <strong>Folder/Add [📁+]</strong> button.</div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>4 Core File Options:</strong> Select <code>📄 New File</code>, <code>📁 New Folder</code>, <code>📂 Open Folder (Device Storage)</code>, or <code>📄 Open File (Device Storage)</code>.</div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>Automatic Starter Templates:</strong> Entering a filename like <code>main.c</code>, <code>main.py</code>, <code>Main.java</code>, or <code>index.html</code> automatically injects clean, ready-to-run boilerplate starter code!</div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>Device Storage Integration:</strong> Seamlessly open and edit any folder or repository saved on your phone's internal storage without root.</div>
-              </li>
-            </ul>
-          </div>
-          <div class="step-img-col">
-            <div class="dual-frames">
-              <div class="dual-frame-item">
-                <div class="frame-label">A. Explorer [📁+] Dropdown Menu</div>
-                <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: Explorer New File and Folder Dropdown" onclick="openLightbox('assets/images/real-step11-explorer-add-menu.jpg', 'Explorer New File and Folder Dropdown')">
-                  <img src="assets/images/real-step11-explorer-add-menu.jpg" alt="Explorer New File and Folder Dropdown" />
-                  <div class="zoom-hint" aria-hidden="true">🔍 Zoom</div>
-                </div>
-              </div>
-              <div class="dual-frame-item">
-                <div class="frame-label">B. New File Dialog with Starter Template</div>
-                <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: Create New File Dialog naming main.c" onclick="openLightbox('assets/images/real-step12-new-file-dialog.jpg', 'Create New File Dialog naming main.c')">
-                  <img src="assets/images/real-step12-new-file-dialog.jpg" alt="Create New File Dialog naming main.c" />
-                  <div class="zoom-hint" aria-hidden="true">🔍 Zoom</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Step 8: Multi-File Tabs & Native C Compilation Output -->
-        <div class="visual-step-card reverse">
-          <div class="step-img-col">
-            <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: Multi Tab Bar with main.cpp and main.c running Clang C" onclick="openLightbox('assets/images/real-step13-c-code-run-output.jpg', 'Multi Tab Bar with main.cpp and main.c running Clang C')">
-              <img src="assets/images/real-step13-c-code-run-output.jpg" alt="Multi Tab Bar with main.cpp and main.c running Clang C" />
-              <div class="zoom-hint" aria-hidden="true">🔍 Tap to Zoom</div>
-            </div>
-          </div>
-          <div class="step-info-col">
-            <div class="step-badge">STEP 8 • MULTI-TAB &amp; C EXECUTION</div>
-            <h3 class="step-title">Multi-Tab Bar &amp; Native C Execution</h3>
-            <p class="step-desc">
-              Your newly created <code>main.c</code> appears right beside <code>main.cpp</code> in the horizontal tab bar with language-specific vector badges.
-            </p>
-            <ul class="action-checklist">
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>Horizontal Tab Bar:</strong> Switch between open files instantly with VS Code-like multi-file tabs.</div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div><strong>Mobile Keyboard Helper Bar:</strong> Single-tap access to <code>#include</code>, <code>stdio.h</code>, <code>printf</code>, <code>Tab</code>, <code>{}</code>, <code>()</code>, <code>;</code> right above the keyboard.</div>
-              </li>
-              <li>
-                <div class="check-icon">✓</div>
-                <div><span class="pointer-pill green">RUN</span> Tap <strong>RUN (▶)</strong>: Clang compiles <code>main.c</code> and immediately outputs <strong>"Hello from C in Code Editor!"</strong> with exit code 0!</div>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- IN-APP COMPILERS & FULL-STACK SETUP GUIDE -->
-    <section id="in-app-guide">
-      <div class="section-head">
-        <div class="section-eyebrow">Built-In Language Reference</div>
-        <h2 class="section-title">In-App Multi-Language Setup Guide</h2>
-        <p class="section-desc">
-          Code Editor includes a comprehensive built-in compiler and package installation guide directly inside the app. Check out the real screenshots from the in-app guide below:
-        </p>
-      </div>
-
-      <div class="inapp-grid">
-        <!-- Guide Part 1 -->
-        <div class="inapp-card">
-          <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: In-App Guide for C, C++, C#, Python" onclick="openLightbox('assets/images/real-guide-compilers-1.jpg', 'In-App Guide: C, C++, C#, Python')">
-            <img src="assets/images/real-guide-compilers-1.jpg" alt="In-App Guide: C, C++, C#, Python" />
-            <div class="zoom-hint" aria-hidden="true">🔍 Tap to Zoom</div>
-          </div>
-          <div class="inapp-card-title">1. Systems &amp; Interpreted</div>
-          <div class="inapp-card-desc">
-            Quick commands &amp; auto-installers for <strong>C</strong> (<code>pkg install clang</code>), <strong>C++</strong> (C++17/20), <strong>C#</strong> (<code>pkg install mono</code>), and <strong>Python 3.12+</strong> (<code>pkg install python</code>).
-          </div>
-        </div>
-
-        <!-- Guide Part 2 -->
-        <div class="inapp-card">
-          <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: In-App Guide for Java, Node, TypeScript, Go, Rust" onclick="openLightbox('assets/images/real-guide-compilers-2.jpg', 'In-App Guide: Java, Node, TypeScript, Go, Rust')">
-            <img src="assets/images/real-guide-compilers-2.jpg" alt="In-App Guide: Java, Node, TypeScript, Go, Rust" />
-            <div class="zoom-hint" aria-hidden="true">🔍 Tap to Zoom</div>
-          </div>
-          <div class="inapp-card-title">2. Enterprise &amp; Modern</div>
-          <div class="inapp-card-desc">
-            Full support for <strong>Java</strong> (<code>pkg install openjdk-21</code>), <strong>Node.js</strong> &amp; <strong>TypeScript</strong> (<code>ts-node</code>), <strong>Go</strong> (<code>pkg install golang</code>), and <strong>Rust</strong> (<code>pkg install rust</code>).
-          </div>
-        </div>
-
-        <!-- Guide Part 3 -->
-        <div class="inapp-card">
-          <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: In-App Guide for Kotlin, PHP, Ruby" onclick="openLightbox('assets/images/real-guide-compilers-3.jpg', 'In-App Guide: Kotlin, PHP, Ruby')">
-            <img src="assets/images/real-guide-compilers-3.jpg" alt="In-App Guide: Kotlin, PHP, Ruby" />
-            <div class="zoom-hint" aria-hidden="true">🔍 Tap to Zoom</div>
-          </div>
-          <div class="inapp-card-title">3. Mobile &amp; Scripting</div>
-          <div class="inapp-card-desc">
-            Pre-configured runtimes for <strong>Kotlin</strong> (<code>pkg install kotlin</code>), <strong>PHP 8+</strong> (<code>pkg install php</code>), and <strong>Ruby 3+</strong> (<code>pkg install ruby</code>).
-          </div>
-        </div>
-
-        <!-- Guide Part 4 -->
-        <div class="inapp-card">
-          <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: In-App Guide for Lua, Web Dev, Full-Stack Node.js" onclick="openLightbox('assets/images/real-guide-web-fullstack.jpg', 'In-App Guide: Lua, Web Dev, Full-Stack Node.js')">
-            <img src="assets/images/real-guide-web-fullstack.jpg" alt="In-App Guide: Lua, Web Dev, Full-Stack Node.js" />
-            <div class="zoom-hint" aria-hidden="true">🔍 Tap to Zoom</div>
-          </div>
-          <div class="inapp-card-title">4. Web, Full-Stack &amp; Tools</div>
-          <div class="inapp-card-desc">
-            <strong>Lua 5.4</strong>, <strong>HTML/CSS Web Live Browser Preview</strong>, <strong>Full-Stack Node.js (package.json / npm)</strong>, and custom package tools (<code>pkg install git make cmake</code>).
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- STANDALONE SPECS & OPEN SOURCE COMPLIANCE -->
-    <section id="about-compliance">
-      <div class="section-head">
-        <div class="section-eyebrow">Specifications &amp; Integrity</div>
-        <h2 class="section-title">Standalone IDE Specs &amp; Open Source Compliance</h2>
-        <p class="section-desc">
-          Code Editor is completely self-contained and strictly adheres to all open-source licensing standards.
-        </p>
-      </div>
-
-      <!-- Compliance Grid -->
-      <div class="compliance-banner">
+      <div class="wrap hero-grid">
         <div>
-          <div class="step-badge" style="background: rgba(56, 189, 248, 0.12); color: #38bdf8; border-color: rgba(56, 189, 248, 0.3);">OFFICIAL APP ARCHITECTURE</div>
-          <h3 style="font-size: 1.8rem; font-weight: 800; color: #ffffff; margin-bottom: 14px;">Code Editor v1.40 Architecture</h3>
-          <p style="color: var(--text-muted); font-size: 0.98rem; line-height: 1.6; margin-bottom: 20px;">
-            A universal, multi-language standalone mobile IDE powered by an embedded Linux userland. No background spyware, no forced subscriptions, and zero external dependencies required.
+          <div class="pill"><span class="pill-dot"></span> LIVE v1.40 • v1.41 COMING SOON</div>
+          <h1>CodeEditor IDE - Mobile Coding</h1>
+          <p>
+            Write, compile, and run 30+ programming languages offline on Android with zero root required. Powered by the Termux aarch64 Linux environment.
           </p>
-          <ul class="action-checklist">
-            <li>
-              <div class="check-icon">✓</div>
-              <div><strong>Multi-File Horizontal Tab Bar:</strong> VS Code &amp; Spck-style responsive tab management.</div>
-            </li>
-            <li>
-              <div class="check-icon">✓</div>
-              <div><strong>Zero-Config Automated Toolchain CDN Installer:</strong> Instant 0–100% progress download from high-speed CDN.</div>
-            </li>
-            <li>
-              <div class="check-icon">✓</div>
-              <div><strong>Built-in Linux Terminal:</strong> Complete with full bash and <code>pkg</code> / <code>apt</code> package management.</div>
-            </li>
-            <li>
-              <div class="check-icon">✓</div>
-              <div><strong>Two-Tier Coding Accessory Bar:</strong> Fast access to language keywords, symbols, and formatting keys.</div>
-            </li>
-          </ul>
-        </div>
-        <div>
-          <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: Code Editor v1.40 About Specifications Dialog" onclick="openLightbox('assets/images/real-about-code-editor-v2.jpg', 'Code Editor v1.40 About Specifications Dialog')">
-            <img src="assets/images/real-about-code-editor-v2.jpg" alt="Code Editor v1.40 About Specifications Dialog" />
-            <div class="zoom-hint" aria-hidden="true">🔍 Tap to Zoom</div>
+          <div class="cta-row">
+            <a href="apk/CodeEditor-v1.40.apk" download="CodeEditor-v1.40.apk" class="btn btn-green">⬇ Direct APK (v1.40 • 3.4 MB)</a>
+            <a href="https://www.phonepeappstore.com/apps/education/code-editor/app.code.editor/?page=details&id=app.code.editor" target="_blank" class="btn">🇮🇳 Indus Appstore</a>
+            <a href="https://github.com/raj40870-pixel/TermCode-IDE-" target="_blank" class="btn">⭐ GitHub (GPLv3)</a>
           </div>
         </div>
-      </div>
 
-      <!-- Licenses Grid -->
-      <div class="compliance-banner" style="margin-top: 30px;">
-        <div>
-          <div class="step-badge" style="background: rgba(16, 185, 129, 0.12); color: #34d399; border-color: rgba(16, 185, 129, 0.3);">FULL LICENSE COMPLIANCE</div>
-          <h3 style="font-size: 1.8rem; font-weight: 800; color: #ffffff; margin-bottom: 14px;">Open Source Licenses &amp; Credits</h3>
-          <p style="color: var(--text-muted); font-size: 0.98rem; line-height: 1.6; margin-bottom: 20px;">
-            Code Editor honors the open-source community by strictly adhering to the terms of GPLv3, GPLv2, Apache 2.0, and PSF-2.0 licenses. External binaries run as standalone aggregate processes.
-          </p>
-          <ul class="action-checklist">
-            <li>
-              <div class="check-icon">✓</div>
-              <div><strong>Termux Project:</strong> GNU General Public License v3.0 (GPLv3) — Terminal emulator &amp; PTY engine.</div>
-            </li>
-            <li>
-              <div class="check-icon">✓</div>
-              <div><strong>LLVM &amp; Clang:</strong> Apache 2.0 License with LLVM Exception — C &amp; C++ compiler toolchains.</div>
-            </li>
-            <li>
-              <div class="check-icon">✓</div>
-              <div><strong>Python 3 Runtime:</strong> Python Software Foundation License (PSF-2.0).</div>
-            </li>
-            <li>
-              <div class="check-icon">✓</div>
-              <div><strong>GNU Project &amp; BusyBox:</strong> GNU General Public License (GPLv3 &amp; GPLv2) — Bash &amp; core utilities.</div>
-            </li>
-            <li>
-              <div class="check-icon">✓</div>
-              <div><strong>Android Open Source Project (AOSP):</strong> Apache License 2.0 — Material Components &amp; SAF.</div>
-            </li>
-          </ul>
+        <div class="spec-card">
+          <div class="spec-head">
+            <span class="dot" style="background:#ef4444"></span>
+            <span class="dot" style="background:#eab308"></span>
+            <span class="dot" style="background:#22c55e"></span>
+            <span style="margin-left:6px">app-specs.json</span>
+          </div>
+          <div class="spec-row"><span>Package ID</span><span>app.code.editor</span></div>
+          <div class="spec-row"><span>Live Release</span><span>v1.40 (Stable)</span></div>
+          <div class="spec-row"><span>Upcoming</span><span>v1.41 (30+ Langs)</span></div>
+          <div class="spec-row"><span>Architecture</span><span>aarch64 (Zero Root)</span></div>
+          <div class="spec-row"><span>License</span><span>GNU GPLv3 (Termux)</span></div>
         </div>
-        <div>
-          <div class="dual-frames">
-            <div class="dual-frame-item">
-              <div class="frame-label">Credits Part 1</div>
-              <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: Open Source Licenses and Attribution Part 1" onclick="openLightbox('assets/images/real-licenses-credits-1.jpg', 'Open Source Licenses and Attribution Part 1')">
-                <img src="assets/images/real-licenses-credits-1.jpg" alt="Open Source Licenses Part 1" />
-                <div class="zoom-hint" aria-hidden="true">🔍 Zoom</div>
-              </div>
-            </div>
-            <div class="dual-frame-item">
-              <div class="frame-label">Credits Part 2</div>
-              <div class="mobile-frame" role="button" tabindex="0" aria-label="Enlarge screenshot: Open Source Licenses and Attribution Part 2" onclick="openLightbox('assets/images/real-licenses-credits-2.jpg', 'Open Source Licenses and Attribution Part 2')">
-                <img src="assets/images/real-licenses-credits-2.jpg" alt="Open Source Licenses Part 2" />
-                <div class="zoom-hint" aria-hidden="true">🔍 Zoom</div>
-              </div>
-            </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Built for Real Mobile Development</h2>
+          <p>Everything you need to code, compile, preview, and push to GitHub from your phone.</p>
+        </div>
+        <div class="feat-grid">
+          <div class="feat-card">
+            <div class="feat-icon">⚡</div>
+            <h3>30+ Offline Languages</h3>
+            <p>On-demand native compilers for C, C++, Rust, Go, Java, Python, Dart, Zig, Nim, Crystal, and more.</p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon">🖥️</div>
+            <h3>Termux Linux Terminal</h3>
+            <p>Full aarch64 shell with interactive stdin/stdout and zero root required.</p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon">🔀</div>
+            <h3>Git &amp; GitHub PAT</h3>
+            <p>Clone, Pull, Commit, and Push repositories directly using your GitHub Personal Access Token.</p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon">🌐</div>
+            <h3>Browser &amp; DevTools</h3>
+            <p>Built-in localhost web server and DevTools Console for live HTML/CSS/JS previews.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Open Source & Termux Credit Banner -->
-    <section id="open-source" style="margin-bottom: 36px;">
-      <div style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.10) 0%, rgba(59, 130, 246, 0.10) 100%); border: 1px solid rgba(52, 211, 153, 0.35); border-radius: 16px; padding: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px;">
-        <div style="max-width: 640px;">
-          <div style="font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; color: #34d399; text-transform: uppercase; margin-bottom: 6px;">100% Open Source • GNU GPLv3 • Powered by Termux</div>
-          <h2 style="font-size: 1.35rem; margin: 0 0 8px 0; color: #f8fafc;">Inspect the Source Code on GitHub</h2>
-          <p style="margin: 0; color: #cbd5e1; font-size: 0.95rem; line-height: 1.6;">
-            TermCode IDE is built transparently on top of the open-source Termux Linux ecosystem. Explore the full Android source code, verify security, or contribute on GitHub.
-          </p>
+    <section>
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Important Setup Notices</h2>
+          <p>Quick tips to keep your offline compiler environment working smoothly.</p>
         </div>
-        <a href="https://github.com/raj40870-pixel/TermCode-IDE-" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 22px; border-radius: 12px; background: #0f172a; border: 1px solid rgba(255,255,255,0.2); color: #ffffff; font-weight: 700; text-decoration: none;">
-          ⭐ View TermCode-IDE on GitHub
-        </a>
+        <div class="notice-grid">
+          <div class="notice notice-warn">
+            <strong>JVM Dependency (Kotlin &amp; Groovy):</strong> <code>Main.kt</code> and <code>Main.groovy</code> require <strong>Java (OpenJDK 21)</strong> to be installed first.
+          </div>
+          <div class="notice notice-danger">
+            <strong>Do NOT Clear App Data:</strong> Never tap <em>Clear Data / Clear Storage</em> in Android Settings after installing compilers—all offline Linux toolchains are stored in private app storage.
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- v1.41 Coming Soon Preview -->
-    <section id="v141-preview">
-      <div class="section-head">
-        <div class="section-eyebrow">Next Major Release • Coming Soon</div>
-        <h2 class="section-title">v1.41 Pro UI &amp; 30+ Languages Preview</h2>
-        <p class="section-desc">
-          Sneak peek of the upcoming v1.41 update featuring a redesigned 5-tab IDE (Browser, Editor, Terminal, Git, Explorer), built-in DevTools Console, GitHub PAT integration, and 30+ native Linux toolchains. (Download currently serves stable v1.40 until v1.41 goes live on Indus Appstore.)
-        </p>
-      </div>
-
-      <div class="guide-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-bottom:28px;">
-        <div class="mobile-frame" role="button" tabindex="0" onclick="openLightbox('assets/images/v141-terminal-30langs.jpg', 'v1.41 Termux Terminal (30+ Languages)')">
-          <img src="assets/images/v141-terminal-30langs.jpg" alt="v1.41 Termux Terminal 30 Languages" />
+    <section id="setup-guide">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>v1.40 Visual Setup Guide (Live Now)</h2>
+          <p>Step-by-step walkthrough of the current live v1.40 release. Click any screenshot to zoom.</p>
         </div>
-        <div class="mobile-frame" role="button" tabindex="0" onclick="openLightbox('assets/images/v141-explorer.jpg', 'v1.41 Project Explorer')">
-          <img src="assets/images/v141-explorer.jpg" alt="v1.41 Project Explorer" />
+        <div class="shots">
+          <div class="shot"><img src="assets/images/real-step1-main-screen.jpg" alt="Main Screen" /><span>1. Main Screen &amp; Terminal</span></div>
+          <div class="shot"><img src="assets/images/real-step2-explorer-drawer.jpg" alt="Explorer Drawer" /><span>2. Explorer Drawer</span></div>
+          <div class="shot"><img src="assets/images/real-step3-menu-options.jpg" alt="Menu Options" /><span>3. Menu &amp; Linux Setup</span></div>
+          <div class="shot"><img src="assets/images/real-step4-install-dialog.jpg" alt="Install Dialog" /><span>4. Install Confirmation</span></div>
+          <div class="shot"><img src="assets/images/real-step5-downloading-linux.jpg" alt="Downloading" /><span>5. Downloading Toolchain</span></div>
         </div>
-        <div class="mobile-frame" role="button" tabindex="0" onclick="openLightbox('assets/images/v141-browser-devtools.jpg', 'v1.41 Built-in Browser & DevTools Console')">
-          <img src="assets/images/v141-browser-devtools.jpg" alt="v1.41 Built-in Browser & DevTools Console" />
-        </div>
-        <div class="mobile-frame" role="button" tabindex="0" onclick="openLightbox('assets/images/v141-git-github.jpg', 'v1.41 Git & GitHub PAT Integration')">
-          <img src="assets/images/v141-git-github.jpg" alt="v1.41 Git & GitHub PAT Integration" />
-        </div>
-      </div>
-
-      <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:18px 20px;">
-        <strong style="color:#34d399;">30+ Languages in v1.41 (Coming Soon):</strong>
-        <p style="margin-top:8px;color:#cbd5e1;line-height:1.7;">
-          C, C++, Java, Kotlin, Python, Rust, Go, Node.js, Deno, Bun, Dart, Zig, Nim, Crystal, Groovy, Racket, Elixir, Erlang, Prolog, Fortran, NASM Assembly, PHP, Ruby, Lua, Perl, Tcl, C# (Mono), Bash/Shell, AWK, HTML/CSS/JS, SQLite3, PostgreSQL, MariaDB.
-        </p>
       </div>
     </section>
 
-    <!-- 15 Supported Languages Cards -->
+    <section id="preview">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>v1.41 Pro UI Preview (Coming Soon)</h2>
+          <p>Click any screenshot to zoom. 5-Tab IDE: Browser, Editor, Terminal, Git, and Explorer.</p>
+        </div>
+        <div class="shots">
+          <div class="shot"><img src="assets/images/v141-terminal-30langs.jpg" alt="Terminal" /><span>Termux Terminal (30+ Langs)</span></div>
+          <div class="shot"><img src="assets/images/v141-explorer.jpg" alt="Explorer" /><span>Project Explorer</span></div>
+          <div class="shot"><img src="assets/images/v141-browser-devtools.jpg" alt="Browser" /><span>Built-in Browser &amp; DevTools</span></div>
+          <div class="shot"><img src="assets/images/v141-git-github.jpg" alt="Git" /><span>Git &amp; GitHub PAT</span></div>
+        </div>
+      </div>
+    </section>
+
     <section id="languages">
-      <div class="section-head">
-        <div class="section-eyebrow">Universal Toolchain Ecosystem</div>
-        <h2 class="section-title">30+ Supported Languages &amp; Stacks (v1.41 Coming Soon)</h2>
-        <p class="section-desc">
-          15+ languages in live v1.40 and 30+ languages in upcoming v1.41 — every language comes with pre-configured compiler commands, starter code, and error parsing.
-        </p>
-      </div>
-
-      <div class="lang-grid">
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #60a5fa;">C</div>
-              <span class="lang-badge">main.c</span>
-            </div>
-            <div class="lang-name">C Language</div>
-            <div class="lang-desc">Systems programming powered by native GCC and Clang LLVM toolchains.</div>
-          </div>
-          <div class="lang-cmd-box">$ gcc main.c -o main && ./main</div>
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>30+ Supported Languages</h2>
+          <p>15+ in live v1.40 and 30+ in upcoming v1.41.</p>
         </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #3b82f6;">C++</div>
-              <span class="lang-badge">main.cpp</span>
-            </div>
-            <div class="lang-name">C++ (C++17/20)</div>
-            <div class="lang-desc">Modern C++ development with STL, OOP, and data structures. Native g++ compiler included.</div>
-          </div>
-          <div class="lang-cmd-box">$ g++ main.cpp -o main && ./main</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #ea580c;">🦀</div>
-              <span class="lang-badge">main.rs</span>
-            </div>
-            <div class="lang-name">Rust &amp; Cargo</div>
-            <div class="lang-desc">Memory-safe systems language with full cargo package manager and rustc compiler support.</div>
-          </div>
-          <div class="lang-cmd-box">$ rustc main.rs && ./main</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #eab308;">🐍</div>
-              <span class="lang-badge">main.py</span>
-            </div>
-            <div class="lang-name">Python 3</div>
-            <div class="lang-desc">Full Python runtime with pip package manager for scripts, algorithms, and backend servers.</div>
-          </div>
-          <div class="lang-cmd-box">$ python3 main.py</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #22c55e;">⚡</div>
-              <span class="lang-badge">server.js</span>
-            </div>
-            <div class="lang-name">Full-Stack Node.js</div>
-            <div class="lang-desc">Run full-stack web servers, Express APIs, NPM packages, and JavaScript backend apps.</div>
-          </div>
-          <div class="lang-cmd-box">$ node server.js</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #f97316;">🌐</div>
-              <span class="lang-badge">index.html</span>
-            </div>
-            <div class="lang-name">HTML, CSS &amp; JS (Web)</div>
-            <div class="lang-desc">Front-end web development with 1-click in-app Live Webview preview. Inspect DOM and UI.</div>
-          </div>
-          <div class="lang-cmd-box">▶ Instant In-App Live Browser</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #f87171;">☕</div>
-              <span class="lang-badge">Main.java</span>
-            </div>
-            <div class="lang-name">Java (OpenJDK 21)</div>
-            <div class="lang-desc">Standard Java SE runtime. Compile and execute enterprise class files and OOP projects.</div>
-          </div>
-          <div class="lang-cmd-box">$ javac Main.java && java Main</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #06b6d4;">🐹</div>
-              <span class="lang-badge">main.go</span>
-            </div>
-            <div class="lang-name">Go (Golang)</div>
-            <div class="lang-desc">Blazing fast concurrency with goroutines. Native go toolchain for microservices and CLI tools.</div>
-          </div>
-          <div class="lang-cmd-box">$ go run main.go</div>
-        </div>
-
-        <div class="lang-card" style="border-color: rgba(168, 85, 247, 0.45);">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #a855f7;">🟣</div>
-              <span class="lang-badge">Main.kt</span>
-            </div>
-            <div class="lang-name">Kotlin <span style="font-size: 0.72rem; padding: 2px 7px; border-radius: 999px; background: rgba(234, 179, 8, 0.2); color: #facc15; font-weight: 700; margin-left: 6px;">Needs Java</span></div>
-            <div class="lang-desc">Modern concise language for JVM. <strong>Note:</strong> Requires Java (OpenJDK 21) installed first to execute the compiler engine.</div>
-          </div>
-          <div class="lang-cmd-box">$ kotlinc Main.kt -include-runtime -d app.jar</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #3b82f6;">TS</div>
-              <span class="lang-badge">main.ts</span>
-            </div>
-            <div class="lang-name">TypeScript <span style="font-size: 0.72rem; padding: 2px 7px; border-radius: 999px; background: rgba(59, 130, 246, 0.2); color: #60a5fa; font-weight: 700; margin-left: 6px;">Node.js</span></div>
-            <div class="lang-desc">Strongly typed JavaScript. Runs via Node.js runtime. Compile with tsc or execute directly with ts-node.</div>
-          </div>
-          <div class="lang-cmd-box">$ npx ts-node main.ts</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #9333ea;">C#</div>
-              <span class="lang-badge">Program.cs</span>
-            </div>
-            <div class="lang-name">C# (.NET / Mono)</div>
-            <div class="lang-desc">C# language support with Mono compiler (mcs/csc) for cross-platform .NET application scripts.</div>
-          </div>
-          <div class="lang-cmd-box">$ mcs Program.cs && mono Program.exe</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #818cf8;">🐘</div>
-              <span class="lang-badge">index.php</span>
-            </div>
-            <div class="lang-name">PHP</div>
-            <div class="lang-desc">Backend web scripting with CLI execution and built-in PHP development web server capabilities.</div>
-          </div>
-          <div class="lang-cmd-box">$ php index.php</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #38bdf8;">🎯</div>
-              <span class="lang-badge">Main.dart</span>
-            </div>
-            <div class="lang-name">Dart <span style="font-size: 0.72rem; padding: 2px 7px; border-radius: 999px; background: rgba(16, 185, 129, 0.2); color: #34d399; font-weight: 700; margin-left: 6px;">v1.41</span></div>
-            <div class="lang-desc">Native Dart SDK execution on Android aarch64 for Flutter-style logic and CLI apps.</div>
-          </div>
-          <div class="lang-cmd-box">$ dart run Main.dart</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #f59e0b;">⚡</div>
-              <span class="lang-badge">main.zig</span>
-            </div>
-            <div class="lang-name">Zig <span style="font-size: 0.72rem; padding: 2px 7px; border-radius: 999px; background: rgba(16, 185, 129, 0.2); color: #34d399; font-weight: 700; margin-left: 6px;">v1.41</span></div>
-            <div class="lang-desc">Systems programming with zero hidden control flow and instant native compilation.</div>
-          </div>
-          <div class="lang-cmd-box">$ zig run main.zig</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #fbbf24;">👑</div>
-              <span class="lang-badge">main.nim</span>
-            </div>
-            <div class="lang-name">Nim <span style="font-size: 0.72rem; padding: 2px 7px; border-radius: 999px; background: rgba(16, 185, 129, 0.2); color: #34d399; font-weight: 700; margin-left: 6px;">v1.41</span></div>
-            <div class="lang-desc">Expressive, Python-like syntax compiled to fast native C/Clang binaries.</div>
-          </div>
-          <div class="lang-cmd-box">$ nim c -r main.nim</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #e2e8f0;">💎</div>
-              <span class="lang-badge">app.cr</span>
-            </div>
-            <div class="lang-name">Crystal <span style="font-size: 0.72rem; padding: 2px 7px; border-radius: 999px; background: rgba(16, 185, 129, 0.2); color: #34d399; font-weight: 700; margin-left: 6px;">v1.41</span></div>
-            <div class="lang-desc">Ruby-inspired syntax with static type checking and native LLVM performance.</div>
-          </div>
-          <div class="lang-cmd-box">$ crystal run app.cr</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #38bdf8;">☕</div>
-              <span class="lang-badge">Main.groovy</span>
-            </div>
-            <div class="lang-name">Groovy <span style="font-size: 0.72rem; padding: 2px 7px; border-radius: 999px; background: rgba(16, 185, 129, 0.2); color: #34d399; font-weight: 700; margin-left: 6px;">v1.41</span></div>
-            <div class="lang-desc">Dynamic JVM scripting language with seamless Java interoperability.</div>
-          </div>
-          <div class="lang-cmd-box">$ groovy Main.groovy</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #f43f5e;">λ</div>
-              <span class="lang-badge">main.rkt</span>
-            </div>
-            <div class="lang-name">Racket <span style="font-size: 0.72rem; padding: 2px 7px; border-radius: 999px; background: rgba(16, 185, 129, 0.2); color: #34d399; font-weight: 700; margin-left: 6px;">v1.41</span></div>
-            <div class="lang-desc">General-purpose Lisp/Scheme dialect for functional programming and language design.</div>
-          </div>
-          <div class="lang-cmd-box">$ racket main.rkt</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #a855f7;">💧</div>
-              <span class="lang-badge">app.ex</span>
-            </div>
-            <div class="lang-name">Elixir <span style="font-size: 0.72rem; padding: 2px 7px; border-radius: 999px; background: rgba(16, 185, 129, 0.2); color: #34d399; font-weight: 700; margin-left: 6px;">v1.41</span></div>
-            <div class="lang-desc">Concurrent, fault-tolerant functional language running on the Erlang BEAM VM.</div>
-          </div>
-          <div class="lang-cmd-box">$ elixir app.ex</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #ef4444;">📡</div>
-              <span class="lang-badge">main.erl</span>
-            </div>
-            <div class="lang-name">Erlang <span style="font-size: 0.72rem; padding: 2px 7px; border-radius: 999px; background: rgba(16, 185, 129, 0.2); color: #34d399; font-weight: 700; margin-left: 6px;">v1.41</span></div>
-            <div class="lang-desc">Battle-tested distributed systems and telecom concurrency runtime.</div>
-          </div>
-          <div class="lang-cmd-box">$ erlc main.erl && erl</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #60a5fa;">🦕</div>
-              <span class="lang-badge">main.ts</span>
-            </div>
-            <div class="lang-name">Deno &amp; Bun <span style="font-size: 0.72rem; padding: 2px 7px; border-radius: 999px; background: rgba(16, 185, 129, 0.2); color: #34d399; font-weight: 700; margin-left: 6px;">v1.41</span></div>
-            <div class="lang-desc">Modern, ultra-fast JavaScript &amp; TypeScript runtimes built for speed.</div>
-          </div>
-          <div class="lang-cmd-box">$ deno run / bun run</div>
-        </div>
-
-        <div class="lang-card">
-          <div>
-            <div class="lang-card-header">
-              <div class="lang-icon-wrap" style="color: #ec4899;">🧠</div>
-              <span class="lang-badge">main.pro</span>
-            </div>
-            <div class="lang-name">Prolog, Fortran, NASM, Perl, Tcl, AWK <span style="font-size: 0.72rem; padding: 2px 7px; border-radius: 999px; background: rgba(16, 185, 129, 0.2); color: #34d399; font-weight: 700; margin-left: 6px;">v1.41</span></div>
-            <div class="lang-desc">Classic logic, scientific computing, x86_64/ELF assembly, and Unix text-processing toolchains.</div>
-          </div>
-          <div class="lang-cmd-box">$ swipl / lfortran / nasm / perl / tclsh / gawk</div>
-        </div>
+        <table class="lang-table">
+          <thead>
+            <tr><th>Category</th><th>Languages</th><th>Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Systems &amp; Compiled</td><td>C, C++, Rust, Go, Zig, Nim, Crystal, Fortran, NASM</td><td><span class="badge-v141">v1.40 / v1.41</span></td></tr>
+            <tr><td>JVM &amp; Mobile</td><td>Java (OpenJDK 21), Kotlin, Groovy, Dart</td><td><span class="badge-v141">v1.40 / v1.41</span></td></tr>
+            <tr><td>Web &amp; Scripting</td><td>Python 3.14, Node.js, TypeScript, Deno, Bun, PHP, Ruby, Lua, Perl, Tcl, Bash, AWK, HTML/CSS</td><td><span class="badge-v141">v1.40 / v1.41</span></td></tr>
+            <tr><td>Functional &amp; Logic</td><td>Elixir, Erlang, Racket, Prolog, C# (Mono)</td><td><span class="badge-v141">v1.41 Coming Soon</span></td></tr>
+          </tbody>
+        </table>
       </div>
     </section>
   </main>
 
-  <!-- Lightbox Modal for Fullscreen Screenshots (Accessible & Smooth Animated) -->
-  <div id="lightbox" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Screenshot fullscreen preview" aria-hidden="true" onclick="closeLightbox()">
-    <button class="lightbox-close" aria-label="Close fullscreen preview" onclick="closeLightbox()">&times;</button>
-    <img id="lightbox-img" class="lightbox-img" src="" alt="Zoomed Screenshot Preview" onclick="event.stopPropagation()" />
-  </div>
-
-  <!-- Footer -->
   <footer>
-    <div class="container">
-      <!-- Ecosystem Cross-Linking: More Developer Tools by Creator -->
-      <div class="ecosystem-tools-section" id="developer-tools">
-        <div class="ecosystem-header">
-          <div class="step-badge" style="background: rgba(0, 242, 254, 0.12); color: #38bdf8; border-color: rgba(0, 242, 254, 0.3);">DEV ECOSYSTEM SUITE</div>
-          <h3 class="ecosystem-title">More Developer Tools by Creator</h3>
-          <p class="ecosystem-subtitle">Explore companion cloud developer tools built for modern programmers, web engineering, and mobile development.</p>
-        </div>
-
-        <div class="ecosystem-grid">
-          <!-- Tool 1: Online Multi-Language Compiler -->
-          <a href="https://compilar.vercel.app/" target="_blank" rel="noopener noreferrer" class="ecosystem-card" aria-label="Launch Online Multi-Language Compiler (compilar.vercel.app)">
-            <div class="ecosystem-card-header">
-              <div class="ecosystem-icon" style="background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(37, 99, 235, 0.2)); border-color: rgba(56, 189, 248, 0.4); color: #38bdf8;">
-                💻
-              </div>
-              <span class="ecosystem-badge" style="background: rgba(56, 189, 248, 0.12); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.3);">Cloud Sandbox</span>
-            </div>
-            <h4 class="ecosystem-tool-name">Online Multi-Language Compiler <span class="ext-arrow" aria-hidden="true">↗</span></h4>
-            <p class="ecosystem-tool-desc">
-              Fast, zero-setup browser IDE and cloud runner. Write, compile, and execute C, C++, Python, Java, JavaScript, and Go in real-time with interactive standard input (stdin) support.
-            </p>
-            <div class="ecosystem-link-cta">
-              <span>Launch compilar.vercel.app</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17l9.2-9.2M17 17V8H8"/></svg>
-            </div>
-          </a>
-
-          <!-- Tool 2: Website to APK Builder -->
-          <a href="https://apkify-builder.vercel.app/" target="_blank" rel="noopener noreferrer" class="ecosystem-card" aria-label="Launch Website to APK Builder (apkify-builder.vercel.app)">
-            <div class="ecosystem-card-header">
-              <div class="ecosystem-icon" style="background: linear-gradient(135deg, rgba(52, 211, 153, 0.2), rgba(16, 185, 129, 0.2)); border-color: rgba(52, 211, 153, 0.4); color: #34d399;">
-                📱
-              </div>
-              <span class="ecosystem-badge" style="background: rgba(52, 211, 153, 0.12); color: #34d399; border: 1px solid rgba(52, 211, 153, 0.3);">PWA to Native APK</span>
-            </div>
-            <h4 class="ecosystem-tool-name">Website to APK Builder (Apkify) <span class="ext-arrow" aria-hidden="true">↗</span></h4>
-            <p class="ecosystem-tool-desc">
-              Convert any responsive website, web app, or PWA into a fully configured, signed Android APK ready for installation and store distribution with custom package names and app icons.
-            </p>
-            <div class="ecosystem-link-cta">
-              <span>Launch apkify-builder.vercel.app</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17l9.2-9.2M17 17V8H8"/></svg>
-            </div>
-          </a>
-        </div>
-      </div>
-
-      <div class="footer-inner">
-        <div class="footer-brand">
-          <img src="assets/images/logo.png" alt="Logo" class="footer-logo" onerror="this.src='assets/images/logo-banner.jpg'" />
-          <div>
-            <div style="font-weight: 800; font-size: 1.15rem; color: #ffffff;">Code Editor</div>
-            <div style="font-size: 0.8rem; color: var(--text-dim);">TermCode IDE for Android</div>
-          </div>
-        </div>
-
-        <div class="footer-links-wrap">
-          <a href="https://www.phonepeappstore.com/apps/education/code-editor/app.code.editor/?page=details&id=app.code.editor" target="_blank" rel="noopener noreferrer">Indus Appstore</a>
-          <a href="https://compilar.vercel.app/" target="_blank" rel="noopener noreferrer" style="color: #38bdf8;">Online Compiler ↗</a>
-          <a href="https://apkify-builder.vercel.app/" target="_blank" rel="noopener noreferrer" style="color: #34d399;">Website to APK ↗</a>
-          <a href="#visual-guide">Setup Guidelines</a>
-          <a href="#in-app-guide">Compilers Guide</a>
-          <a href="#languages">Languages</a>
-          <a href="#about-compliance">Specs &amp; Licenses</a>
-          <a href="privacy.html">Privacy Policy</a>
-          <a href="sitemap.xml" target="_blank">Sitemap</a>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <div>© 2026 Code Editor (TermCode IDE). Built for Developers Worldwide.</div>
-        <div>Latest Release v1.40 • versionCode 37 • Target SDK 36</div>
-        <div style="font-size: 0.85rem; color: var(--text-dim); margin-top: 6px;">Developer Email: <a href="mailto:raj40870@gmail.com" style="color: var(--secondary); text-decoration: none;">raj40870@gmail.com</a> &bull; Support: <a href="mailto:kamaljit44501@gmail.com" style="color: var(--secondary); text-decoration: none;">kamaljit44501@gmail.com</a> &bull; <a href="privacy.html" style="color: var(--secondary); text-decoration: underline;">Privacy Policy &amp; Compliance</a></div>
-      </div>
+    <div class="wrap">
+      CodeEditor IDE - Mobile Coding • Powered by <a href="https://termux.dev/" target="_blank">Termux</a> • <a href="https://github.com/raj40870-pixel/TermCode-IDE-" target="_blank">Open Source (GPLv3)</a> • <a href="privacy.html">Privacy Policy</a>
     </div>
   </footer>
 
-  <!-- External Script -->
-  <script src="js/main.js"></script>
+  <div id="lightbox" class="modal">
+    <img id="lightbox-img" src="" alt="Preview" />
+  </div>
+
+  <script src="js/main.js?v=2"></script>
 </body>
 </html>
