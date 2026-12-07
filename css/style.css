@@ -27,6 +27,9 @@ a { color: var(--primary); text-decoration: none; }
   font-size: 0.8rem;
   padding: 9px 0;
   border-bottom: 2px solid var(--green);
+  position: sticky;
+  top: 0;
+  z-index: 60;
 }
 
 header {
@@ -34,7 +37,7 @@ header {
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
   position: sticky;
-  top: 0;
+  top: 38px;
   z-index: 50;
 }
 
