@@ -8,7 +8,7 @@
 
 [![Indus Appstore](https://img.shields.io/badge/Indus_Appstore-Live_on_Store-00C853?style=for-the-badge&logo=googleplay&logoColor=white)](https://www.phonepeappstore.com/apps/education/code-editor/app.code.editor/?page=details&id=app.code.editor)
 
-[![Latest Release](https://img.shields.io/badge/Latest_Release-v1.40_Live_Build-success?style=for-the-badge&logo=android&logoColor=white)](https://code-eidter-apk-website.vercel.app/)
+[![Latest Release](https://img.shields.io/badge/Latest_Release-v1.41_Live_Build-success?style=for-the-badge&logo=android&logoColor=white)](https://code-eidter-apk-website.vercel.app/)
 
 [![Indus Appstore](https://img.shields.io/badge/Indus_Appstore-Live_on_Store-00C853?style=for-the-badge&logo=googleplay&logoColor=white)](https://www.phonepeappstore.com/apps/education/code-editor/app.code.editor/?page=details&id=app.code.editor)
 
@@ -22,13 +22,18 @@
 
 - 🏪 **Official Store Listing (Indus Appstore)**: [CodeEditor IDE on Indus Appstore](https://www.phonepeappstore.com/apps/education/code-editor/app.code.editor/?page=details&id=app.code.editor)
 
-- 📱 **Current Release**: Version 1.40 (Target SDK 36, versionCode 37, package `app.code.editor`) — Live on Indian App Store & Web Portal.
+- 📱 **Current Release**: Version 1.41 (Target SDK 36, versionCode 38, package `app.code.editor`) — Live on Indian App Store & Web Portal.
 
 ---
 
 ---
 
-## 🚀 Version Evolution: What's New in v1.40 & v1.4.9
+## 🚀 Version Evolution: What's New in v1.41, v1.40 & v1.4.9
+
+### ⚡ What's New in Version 1.41 (versionCode 38, Target SDK 36) — Officially Live!
+- 📱 **30+ Offline Languages**: Run supported programming languages offline on Android with zero root required.
+- 🧰 **5-Tab Pro UI**: Browser, Editor, Terminal, Git, and Explorer, with built-in DevTools and GitHub PAT support.
+- 🏪 **Indus Appstore Release**: Officially published for package `app.code.editor`.
 
 ### ⚡ What's New in Version 1.40 (versionCode 37, Target SDK 36) — Officially Live!
 - 🌐 **Built-in Linux Environment CDN Integration**:
@@ -69,7 +74,7 @@ The portal serves official APK downloads, visual walkthroughs, and compiler setu
 
 
 
-- **⚡ Official Web Download Hub**: Direct download portal for the signed v1.40 APK (`CodeEditor-v1.40.apk`, Target SDK 36 Compatibility Mode, versionCode 37, package `app.code.editor`).
+- **⚡ Official Web Download Hub**: Direct download portal for the signed v1.41 APK (`CodeEditor-v1.41.apk`, Target SDK 36, versionCode 38, package `app.code.editor`).
 
 - **📦 Standardized Package Name (`app.code.editor`)**: Clean, store-compliant package ID tailored for Indus Appstore and Android ecosystems.
 
@@ -93,7 +98,7 @@ The portal serves official APK downloads, visual walkthroughs, and compiler setu
 
 - **📄 APK Metadata (`version.json`)**: Live endpoint for in-app version verification and direct downloads.
 
-- **🛠️ 15+ Compilers & Language Showcase**: Starter templates and guides for C, C++, Python, Java, Node.js Full-Stack, HTML/CSS Web, TypeScript, Go, Rust, Kotlin, C# Mono, PHP, Ruby, and Lua.
+- **🛠️ 30+ Compilers & Language Showcase**: Starter templates and guides for C, C++, Python, Java, Node.js Full-Stack, HTML/CSS Web, TypeScript, Go, Rust, Kotlin, C# Mono, PHP, Ruby, and Lua.
 
 - **🎨 Modern Developer-Focused UI**: Built with pure semantic HTML5, CSS3, and vanilla JavaScript—zero heavy frameworks, lightning-fast first contentful paint (FCP), and full mobile responsiveness.
 
@@ -145,17 +150,17 @@ This file records the current direct-download APK details:
 
 ```json
 {
-  "versionCode": 37,
-  "versionName": "1.40",
+  "versionCode": 38,
+  "versionName": "1.41",
   "storeUrl": "https://www.phonepeappstore.com/apps/education/code-editor/app.code.editor/?page=details&id=app.code.editor",
-  "apkUrl": "https://code-eidter-apk-website.vercel.app/apk/CodeEditor-v1.40.apk",
-  "latestApkUrl": "https://code-eidter-apk-website.vercel.app/apk/CodeEditor-v1.40.apk",
+  "apkUrl": "https://code-eidter-apk-website.vercel.app/apk/CodeEditor-v1.41.apk",
+  "latestApkUrl": "https://code-eidter-apk-website.vercel.app/apk/CodeEditor-v1.41.apk",
   "websiteUrl": "https://code-eidter-apk-website.vercel.app/",
-  "sha256": "c713779391a326d7333a08b52906417e47bee83ebfe6d2627f9637289afdd63a",
-  "fileSize": "3.43 MB",
-  "fileSizeBytes": 3594580,
-  "releaseNotes": "CodeEditor IDE v1.40 (versionCode 37, Target SDK 36 Compatibility Mode, package app.code.editor): Officially published and live! Complete offline IDE for 15+ programming languages, automated CDN bootstrap toolchain installer, enhanced terminal environment, Android 7.0-16 support.",
-  "publishedAt": "2026-11-13"
+  "sha256": "5cd5816835df911f32012887c4f52e4fb57f76088c92362bb9de937c53841015",
+  "fileSize": "3.47 MB",
+  "fileSizeBytes": 3642750,
+  "releaseNotes": "CodeEditor IDE v1.41 (versionCode 38, Target SDK 36, package app.code.editor): Officially published and live on the Indus Appstore. Run 30+ programming languages offline with the 5-tab Pro UI, Git and GitHub PAT support, and built-in Browser and DevTools.",
+  "publishedAt": "2026-12-09"
 }
 ```
 
@@ -227,7 +232,8 @@ code-editor-website/
 
 ├── apk/
 
-│   └── CodeEditor-v1.40.apk    # Main official release APK (target SDK 36, versionCode 37)
+│   ├── CodeEditor-v1.41.apk    # Current official release APK (target SDK 36, versionCode 38)
+│   └── CodeEditor-v1.40.apk    # Previous official release APK (target SDK 36, versionCode 37)
 
 ├── assets/
 
