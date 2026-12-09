@@ -232,8 +232,7 @@ code-editor-website/
 
 ├── apk/
 
-│   ├── CodeEditor-v1.41.apk    # Current official release APK (target SDK 36, versionCode 38)
-│   └── CodeEditor-v1.40.apk    # Previous official release APK (target SDK 36, versionCode 37)
+│   └── CodeEditor-v1.41.apk    # Current official release APK (target SDK 36, versionCode 38)
 
 ├── assets/
 
