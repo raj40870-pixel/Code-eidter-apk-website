@@ -8,6 +8,6 @@
     "sha256": "c713779391a326d7333a08b52906417e47bee83ebfe6d2627f9637289afdd63a",
     "fileSize": "3.43 MB",
     "fileSizeBytes": 3594580,
-    "releaseNotes": "CodeEditor IDE v1.40 (versionCode 37, Target SDK 36, package app.code.editor): Officially available download with 30+ offline programming languages, embedded Linux environment, 5-tab Pro UI, Git and GitHub PAT support, and built-in Browser and DevTools.",
+    "releaseNotes": "CodeEditor IDE v1.40 (versionCode 37, Target SDK 36, package app.code.editor): Officially available download with 15 verified offline programming languages, embedded Linux environment, 5-tab Pro UI, Git and GitHub PAT support, and built-in Browser and DevTools.",
     "publishedAt": "2026-12-07"
 }

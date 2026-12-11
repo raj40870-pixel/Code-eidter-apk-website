@@ -31,7 +31,7 @@
 ## 🚀 Version Evolution: What's New in v1.41, v1.40 & v1.4.9
 
 ### ⚡ What's New in Version 1.41 (versionCode 38, Target SDK 36) — Officially Live!
-- 📱 **30+ Offline Languages**: Run supported programming languages offline on Android with zero root required.
+- 📱 **15 Offline Languages**: Run verified supported programming languages offline on Android with zero root required.
 - 🧰 **5-Tab Pro UI**: Browser, Editor, Terminal, Git, and Explorer, with built-in DevTools and GitHub PAT support.
 - 🏪 **Indus Appstore Release**: Officially published for package `app.code.editor`.
 
@@ -98,7 +98,7 @@ The portal serves official APK downloads, visual walkthroughs, and compiler setu
 
 - **📄 APK Metadata (`version.json`)**: Live endpoint for in-app version verification and direct downloads.
 
-- **🛠️ 30+ Compilers & Language Showcase**: Starter templates and guides for C, C++, Python, Java, Node.js Full-Stack, HTML/CSS Web, TypeScript, Go, Rust, Kotlin, C# Mono, PHP, Ruby, and Lua.
+- **🛠️ 15 Compilers & Language Showcase**: Starter templates and guides for C, C++, Python, Java, Node.js Full-Stack, HTML/CSS Web, TypeScript, Go, Rust, Kotlin, C# Mono, PHP, Ruby, and Lua.
 
 - **🎨 Modern Developer-Focused UI**: Built with pure semantic HTML5, CSS3, and vanilla JavaScript—zero heavy frameworks, lightning-fast first contentful paint (FCP), and full mobile responsiveness.
 
@@ -159,7 +159,7 @@ This file records the current direct-download APK details:
   "sha256": "c713779391a326d7333a08b52906417e47bee83ebfe6d2627f9637289afdd63a",
   "fileSize": "3.43 MB",
   "fileSizeBytes": 3594580,
-  "releaseNotes": "CodeEditor IDE v1.40 (versionCode 37, Target SDK 36, package app.code.editor): Official latest download with 30+ offline programming languages, embedded Linux environment, 5-tab Pro UI, Git and GitHub PAT support, and built-in Browser and DevTools.",
+  "releaseNotes": "CodeEditor IDE v1.40 (versionCode 37, Target SDK 36, package app.code.editor): Official latest download with 15 verified offline programming languages, embedded Linux environment, 5-tab Pro UI, Git and GitHub PAT support, and built-in Browser and DevTools.",
   "publishedAt": "2026-12-07"
 }
 ```
