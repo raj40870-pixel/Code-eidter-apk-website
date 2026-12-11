@@ -8,7 +8,7 @@
 
 [![Indus Appstore](https://img.shields.io/badge/Indus_Appstore-Live_on_Store-00C853?style=for-the-badge&logo=googleplay&logoColor=white)](https://www.phonepeappstore.com/apps/education/code-editor/app.code.editor/?page=details&id=app.code.editor)
 
-[![Latest Release](https://img.shields.io/badge/Latest_Release-v1.41_Live_Build-success?style=for-the-badge&logo=android&logoColor=white)](https://code-eidter-apk-website.vercel.app/)
+[![Latest Release](https://img.shields.io/badge/Latest_Release-v1.40_Live_Build-success?style=for-the-badge&logo=android&logoColor=white)](https://termcode-ide-website.pages.dev/)
 
 [![Indus Appstore](https://img.shields.io/badge/Indus_Appstore-Live_on_Store-00C853?style=for-the-badge&logo=googleplay&logoColor=white)](https://www.phonepeappstore.com/apps/education/code-editor/app.code.editor/?page=details&id=app.code.editor)
 
@@ -18,11 +18,11 @@
 
 ## 🌐 Official Website Portal
 
-- 🔗 **Official Website Portal**: [https://code-eidter-apk-website.vercel.app/](https://code-eidter-apk-website.vercel.app/)
+- 🔗 **Official Website Portal**: [https://termcode-ide-website.pages.dev/](https://termcode-ide-website.pages.dev/)
 
 - 🏪 **Official Store Listing (Indus Appstore)**: [CodeEditor IDE on Indus Appstore](https://www.phonepeappstore.com/apps/education/code-editor/app.code.editor/?page=details&id=app.code.editor)
 
-- 📱 **Current Release**: Version 1.41 (Target SDK 36, versionCode 38, package `app.code.editor`) — Live on Indian App Store & Web Portal.
+- 📱 **Current Release**: Version 1.40 (Target SDK 36, versionCode 37, package `app.code.editor`) — Official latest download.
 
 ---
 
@@ -74,7 +74,7 @@ The portal serves official APK downloads, visual walkthroughs, and compiler setu
 
 
 
-- **⚡ Official Web Download Hub**: Direct download portal for the signed v1.41 APK (`CodeEditor-v1.41.apk`, Target SDK 36, versionCode 38, package `app.code.editor`).
+- **⚡ Official Web Download Hub**: Direct download portal for the signed v1.40 APK (`CodeEditor-v1.40.apk`, Target SDK 36, versionCode 37, package `app.code.editor`).
 
 - **📦 Standardized Package Name (`app.code.editor`)**: Clean, store-compliant package ID tailored for Indus Appstore and Android ecosystems.
 
@@ -150,17 +150,17 @@ This file records the current direct-download APK details:
 
 ```json
 {
-  "versionCode": 38,
-  "versionName": "1.41",
+  "versionCode": 37,
+  "versionName": "1.40",
   "storeUrl": "https://www.phonepeappstore.com/apps/education/code-editor/app.code.editor/?page=details&id=app.code.editor",
-  "apkUrl": "https://code-eidter-apk-website.vercel.app/apk/CodeEditor-v1.41.apk",
-  "latestApkUrl": "https://code-eidter-apk-website.vercel.app/apk/CodeEditor-v1.41.apk",
-  "websiteUrl": "https://code-eidter-apk-website.vercel.app/",
-  "sha256": "5cd5816835df911f32012887c4f52e4fb57f76088c92362bb9de937c53841015",
-  "fileSize": "3.47 MB",
-  "fileSizeBytes": 3642750,
-  "releaseNotes": "CodeEditor IDE v1.41 (versionCode 38, Target SDK 36, package app.code.editor): Officially published and live on the Indus Appstore. Run 30+ programming languages offline with the 5-tab Pro UI, Git and GitHub PAT support, and built-in Browser and DevTools.",
-  "publishedAt": "2026-12-09"
+  "apkUrl": "https://termcode-ide-website.pages.dev/apk/CodeEditor-v1.40.apk",
+  "latestApkUrl": "https://termcode-ide-website.pages.dev/apk/CodeEditor-v1.40.apk",
+  "websiteUrl": "https://termcode-ide-website.pages.dev/",
+  "sha256": "c713779391a326d7333a08b52906417e47bee83ebfe6d2627f9637289afdd63a",
+  "fileSize": "3.43 MB",
+  "fileSizeBytes": 3594580,
+  "releaseNotes": "CodeEditor IDE v1.40 (versionCode 37, Target SDK 36, package app.code.editor): Official latest download with 30+ offline programming languages, embedded Linux environment, 5-tab Pro UI, Git and GitHub PAT support, and built-in Browser and DevTools.",
+  "publishedAt": "2026-12-07"
 }
 ```
 
@@ -232,7 +232,7 @@ code-editor-website/
 
 ├── apk/
 
-│   └── CodeEditor-v1.41.apk    # Current official release APK (target SDK 36, versionCode 38)
+│   └── CodeEditor-v1.40.apk    # Current official release APK (target SDK 36, versionCode 37)
 
 ├── assets/
 
