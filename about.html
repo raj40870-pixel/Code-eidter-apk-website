@@ -73,9 +73,20 @@
       color: #79c0ff;
       margin-bottom: 8px;
     }
-    .proj-links { margin-top: 14px; display: flex; gap: 14px; font-size: 0.85rem; }
-    .proj-links a { color: #38bdf8; text-decoration: none; font-weight: 600; }
-    .proj-links a:hover { text-decoration: underline; }
+    .proj-links { margin-top: 14px; display: flex; gap: 14px; font-size: 0.88rem; }
+    .proj-links a {
+      display: inline-block;
+      padding: 6px 12px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 6px;
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .proj-links a:hover {
+      background: rgba(56, 189, 248, 0.25);
+    }
 
     /* Skills Pills */
     .skills-wrap { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
@@ -139,19 +150,18 @@
         <p style="margin: 0; font-size: 0.92rem;">Developed end-to-end full-stack web applications with scalable UI components and RESTful APIs.</p>
       </div>
 
-      <h2>Other Featured Projects</h2>
+      <h2>Other Live Projects</h2>
       <div class="proj-grid">
         <div class="proj-item">
           <div>
             <span class="proj-tag">Cloud Build SaaS</span>
             <h3>APKify Builder</h3>
             <p style="margin: 0; font-size: 0.9rem;">
-              Cloud-based SaaS converting website URLs, HTML/CSS/JS, and ZIP projects into installable Android APKs via Docker &amp; GitHub Actions.
+              Cloud-based SaaS converting website URLs, HTML/CSS/JS, and ZIP projects into installable Android APKs via Docker &amp; automated cloud builds.
             </p>
           </div>
           <div class="proj-links">
-            <a href="https://workers.dev" target="_blank">Live App →</a>
-            <a href="https://github.com" target="_blank">GitHub →</a>
+            <a href="https://workers.dev" target="_blank" rel="noopener noreferrer">Visit Live App ↗</a>
           </div>
         </div>
 
@@ -164,8 +174,7 @@
             </p>
           </div>
           <div class="proj-links">
-            <a href="https://vercel.app" target="_blank">Live App →</a>
-            <a href="https://github.com" target="_blank">GitHub →</a>
+            <a href="https://vercel.app" target="_blank" rel="noopener noreferrer">Visit Live App ↗</a>
           </div>
         </div>
 
@@ -178,7 +187,7 @@
             </p>
           </div>
           <div class="proj-links">
-            <a href="https://github.com" target="_blank">Explore on GitHub →</a>
+            <a href="https://vercel.app" target="_blank" rel="noopener noreferrer">Visit Live App ↗</a>
           </div>
         </div>
       </div>
@@ -199,8 +208,8 @@
 
       <h2>Connect</h2>
       <div class="dev-actions">
-        <a href="https://github.com" target="_blank">GitHub</a>
-        <a href="https://linkedin.com" target="_blank" class="outline">LinkedIn</a>
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="outline">LinkedIn</a>
         <a href="mailto:kamaljit444501@gmail.com" class="outline">kamaljit444501@gmail.com</a>
       </div>
     </div>
