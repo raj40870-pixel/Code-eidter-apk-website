@@ -3,121 +3,235 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Developer - Kamaljit | CodeEditor IDE</title>
+  <title>About Developer - Kamaljit | Agentic AI & Open-Source Builder</title>
   <link rel="stylesheet" href="css/style.css">
   <style>
-    body {
-      background-color: #0f172a;
-      color: #e2e8f0;
-      font-family: system-ui, -apple-system, sans-serif;
-      margin: 0;
-      padding: 0;
-    }
-    .about-wrapper {
-      max-width: 820px;
+    .about-card {
+      max-width: 900px;
       margin: 50px auto;
-      padding: 32px;
-      background: #1e293b;
-      border: 1px solid #334155;
-      border-radius: 12px;
+      padding: 36px;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 14px;
+      color: #e6edf3;
     }
-    .back-link {
+    .about-card h1 { margin-bottom: 6px; color: #ffffff; font-size: 2.2rem; }
+    .dev-location { color: #8b949e; font-size: 0.92rem; margin-bottom: 12px; }
+    .dev-subtitle {
       display: inline-block;
-      margin-bottom: 20px;
-      color: #38bdf8;
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .dev-title {
-      margin: 0;
-      font-size: 2rem;
-      color: #ffffff;
-    }
-    .dev-tag {
-      display: inline-block;
-      margin-top: 8px;
-      padding: 5px 12px;
+      padding: 5px 14px;
       background: rgba(56, 189, 248, 0.15);
       color: #38bdf8;
       border: 1px solid #38bdf8;
       border-radius: 20px;
-      font-size: 0.85rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 24px;
     }
-    h2 {
-      margin-top: 28px;
+    .about-card h2 {
+      margin-top: 32px;
+      margin-bottom: 14px;
       padding-bottom: 8px;
-      border-bottom: 1px solid #334155;
+      border-bottom: 1px solid #30363d;
       color: #ffffff;
       font-size: 1.3rem;
     }
-    p {
-      line-height: 1.7;
-      color: #cbd5e1;
+    .about-card p { line-height: 1.75; color: #c9d1d9; }
+    
+    /* Experience List */
+    .exp-item {
+      margin-bottom: 16px;
+      padding-left: 14px;
+      border-left: 3px solid #38bdf8;
     }
-    .project-box {
-      background: #0f172a;
-      border: 1px solid #334155;
-      padding: 16px;
-      border-radius: 8px;
+    .exp-item h3 { margin: 0; font-size: 1.05rem; color: #ffffff; }
+    .exp-meta { font-size: 0.85rem; color: #8b949e; margin: 2px 0 6px 0; }
+
+    /* Projects Grid */
+    .proj-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
       margin-top: 14px;
     }
-    .project-box h3 {
-      margin: 0 0 6px 0;
-      color: #38bdf8;
+    .proj-item {
+      background: #0d1117;
+      border: 1px solid #30363d;
+      padding: 18px;
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
-    .btn-group a {
+    .proj-item h3 { margin: 0 0 8px 0; color: #58a6ff; font-size: 1.08rem; }
+    .proj-tag {
       display: inline-block;
-      margin-right: 12px;
-      margin-top: 12px;
-      padding: 10px 18px;
-      background: #2563eb;
-      color: #ffffff;
-      text-decoration: none;
-      border-radius: 6px;
-      font-weight: 600;
+      font-size: 0.75rem;
+      padding: 2px 8px;
+      border-radius: 4px;
+      background: #21262d;
+      color: #79c0ff;
+      margin-bottom: 8px;
     }
-    .btn-group a.secondary {
-      background: #334155;
+    .proj-links { margin-top: 12px; display: flex; gap: 12px; font-size: 0.85rem; }
+    .proj-links a { color: #38bdf8; text-decoration: none; font-weight: 600; }
+    .proj-links a:hover { text-decoration: underline; }
+
+    /* Skills Pills */
+    .skills-wrap { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .skill-pill {
+      background: #21262d;
+      border: 1px solid #30363d;
+      color: #c9d1d9;
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+    }
+
+    /* Action Buttons */
+    .dev-actions { margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap; }
+    .dev-actions a {
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      background: #238636;
+      color: #ffffff;
+    }
+    .dev-actions a.outline {
+      background: #21262d;
+      border: 1px solid #30363d;
     }
   </style>
 </head>
 <body>
+  <div class="container">
+    <div class="about-card">
+      <p style="margin-bottom: 16px;"><a href="/" style="color: #58a6ff; text-decoration: none;">← Back to Home</a></p>
+      <h1>Kamaljit</h1>
+      <div class="dev-location">Jalandhar, Punjab, India • BCA (3rd Sem) at Lovely Professional University (LPU)</div>
+      <span class="dev-subtitle">Agentic AI Developer • AI Automation &amp; Open-Source Builder</span>
 
-  <div class="about-wrapper">
-    <a href="index.html" class="back-link">← Back to Home</a>
-
-    <h1 class="dev-title">Kamaljit</h1>
-    <span class="dev-tag">Android &amp; Open-Source Developer • India</span>
-
-    <h2>About Developer</h2>
-    <p>
-      Hi! I'm <strong>Kamaljit</strong>, an independent Android and open-source developer from India. 
-      Currently, I am pursuing my <strong>Bachelor of Computer Applications (BCA - 3rd Semester)</strong> at 
-      <strong>Lovely Professional University (LPU)</strong>. I created <strong>CodeEditor IDE</strong> so students and 
-      developers can write, compile, and run 15+ programming languages offline on Android without needing root access.
-    </p>
-
-    <h2>My Projects</h2>
-    <div class="project-box">
-      <h3>CodeEditor IDE - Mobile Coding</h3>
-      <p style="margin: 0; font-size: 0.95rem;">
-        An open-source (GNU GPLv3), Termux-powered mobile IDE supporting C, C++, Rust, Go, Java, Python, Node.js, and more offline on Android.
+      <h2>About Me &amp; My Focus</h2>
+      <p>
+        Hi! I'm <strong>Kamaljit</strong>, an <strong>Agentic AI &amp; Automation Developer</strong> from Punjab, India, currently pursuing my 
+        <strong>Bachelor of Computer Applications (BCA)</strong> at <strong>Lovely Professional University (LPU)</strong>. 
+        My primary focus is building autonomous AI agents, intelligent workflow automations, and AI-powered web platforms.
       </p>
-    </div>
-
-    <div class="project-box">
-      <h3>More Open-Source Tools &amp; Apps</h3>
-      <p style="margin: 0; font-size: 0.95rem;">
-        Explore my other Android apps, web portals, and developer utilities directly on my GitHub profile.
+      <p style="margin-top: 10px;">
+        While traditional Android app development is not my primary career path, I created <strong>CodeEditor IDE</strong> as my personal open-source dream project to give students and developers a free, offline Linux-powered coding environment on mobile.
       </p>
-    </div>
 
-    <h2>Contact &amp; Links</h2>
-    <div class="btn-group">
-      <a href="https://github.com" target="_blank">GitHub Profile</a>
-      <a href="mailto:kamaljit444501@gmail.com" class="secondary">kamaljit444501@gmail.com</a>
+      <h2>Experience &amp; Internships</h2>
+      <div class="exp-item">
+        <h3>Agentic AI Intern — Nyra Private Limited</h3>
+        <div class="exp-meta">Sep 2026 – Present • Python, AI Agents, LLM Workflows</div>
+        <p style="margin: 0; font-size: 0.92rem;">Building agentic AI pipelines, Python automation tools, and intelligent LLM-driven workflows.</p>
+      </div>
+      <div class="exp-item">
+        <h3>AI Automation &amp; Intelligent Solutions Intern — BharatCares x IBM SkillsBuild (AICTE)</h3>
+        <div class="exp-meta">Jun 2026 – Jul 2026 • Autonomous AI Agents &amp; Task Automation</div>
+        <p style="margin: 0; font-size: 0.92rem;">Designed AI automation workflows and intelligent solution prototypes across a 6-week AICTE-affiliated industry track.</p>
+      </div>
+      <div class="exp-item">
+        <h3>Full Stack Development Mentee — Pregrad Mentorship Program</h3>
+        <div class="exp-meta">Jan 2026 – May 2026 • React, Node.js, Express, MongoDB</div>
+        <p style="margin: 0; font-size: 0.92rem;">Developed end-to-end full-stack web applications with scalable UI components and RESTful APIs.</p>
+      </div>
+
+      <h2>Featured Projects</h2>
+      <div class="proj-grid">
+        <div class="proj-item">
+          <div>
+            <span class="proj-tag">Open-Source Dream Project</span>
+            <h3>CodeEditor IDE - Mobile Coding</h3>
+            <p style="margin: 0; font-size: 0.9rem;">
+              Termux-powered open-source (GPLv3) mobile IDE supporting 30+ languages offline on Android with zero root required.
+            </p>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com" target="_blank">GitHub →</a>
+            <a href="https://phonepeappstore.com" target="_blank">Indus Appstore →</a>
+          </div>
+        </div>
+
+        <div class="proj-item">
+          <div>
+            <span class="proj-tag">Cloud Build SaaS</span>
+            <h3>APKify Builder</h3>
+            <p style="margin: 0; font-size: 0.9rem;">
+              Cloud-based SaaS converting website URLs, HTML/CSS/JS, and ZIP projects into installable Android APKs via Docker &amp; GitHub Actions.
+            </p>
+          </div>
+          <div class="proj-links">
+            <a href="https://workers.dev" target="_blank">Live App →</a>
+            <a href="https://github.com" target="_blank">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="proj-item">
+          <div>
+            <span class="proj-tag">AI &amp; Gemini API</span>
+            <h3>Career Nav AI</h3>
+            <p style="margin: 0; font-size: 0.9rem;">
+              AI career platform offering resume ATS score analysis, personalized roadmaps, salary insights, and a bilingual (Hindi-English) AI mentor.
+            </p>
+          </div>
+          <div class="proj-links">
+            <a href="https://vercel.app" target="_blank">Live App →</a>
+            <a href="https://github.com" target="_blank">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="proj-item">
+          <div>
+            <span class="proj-tag">Machine Learning</span>
+            <h3>Dynamic Pricing Predictor</h3>
+            <p style="margin: 0; font-size: 0.9rem;">
+              End-to-end ML dynamic pricing engine analyzing distance, traffic, and weather multipliers (0.9972 R² score) deployed on Streamlit.
+            </p>
+          </div>
+          <div class="proj-links">
+            <a href="https://streamlit.app" target="_blank">Live App →</a>
+            <a href="https://github.com" target="_blank">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="proj-item">
+          <div>
+            <span class="proj-tag">Cloud Execution</span>
+            <h3>Online Multi-Language Compiler</h3>
+            <p style="margin: 0; font-size: 0.9rem;">
+              Web-based online code execution environment supporting 20+ programming languages directly in the browser.
+            </p>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com" target="_blank">Explore on GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <h2>Core Technical Stack</h2>
+      <div class="skills-wrap">
+        <span class="skill-pill">Agentic Workflows</span>
+        <span class="skill-pill">Prompt Engineering</span>
+        <span class="skill-pill">Gemini API</span>
+        <span class="skill-pill">Python</span>
+        <span class="skill-pill">JavaScript</span>
+        <span class="skill-pill">React.js</span>
+        <span class="skill-pill">Node.js &amp; Express</span>
+        <span class="skill-pill">MongoDB</span>
+        <span class="skill-pill">Docker &amp; Linux Shell</span>
+        <span class="skill-pill">Streamlit &amp; Vercel</span>
+      </div>
+
+      <h2>Connect</h2>
+      <div class="dev-actions">
+        <a href="https://github.com" target="_blank">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" class="outline">LinkedIn</a>
+        <a href="mailto:kamaljit444501@gmail.com" class="outline">kamaljit444501@gmail.com</a>
+      </div>
     </div>
   </div>
-
 </body>
 </html>
